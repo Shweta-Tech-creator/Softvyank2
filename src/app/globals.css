@@ -1,0 +1,241 @@
+@import "tailwindcss";
+
+@theme {
+  /* ─── Softvyank Brand Palette ──────────────────────────── */
+  --color-primary: #09DFF3;          /* Brand Cyan — accent, CTAs, highlights */
+  --color-primary-dark: #00B8CF;     /* Darker cyan for hover states */
+  --color-navy: #00263A;             /* Deep Navy — headings, dark surfaces */
+  --color-navy-deep: #001824;        /* Deepest Navy — hero bg, CTA sections */
+  --color-steel: #5889A2;            /* Steel Blue — supporting tones */
+  --color-steel-mid: #466D81;        /* Mid Steel — muted text, borders */
+  --color-charcoal: #00263A;         /* Body headings — brand navy */
+  --color-muted-text: #466D81;       /* Muted text — steel blue-gray */
+
+  --font-poppins: var(--font-poppins);
+  --font-inter: var(--font-inter);
+
+  --animate-infinite-scroll: infinite-scroll 40s linear infinite;
+  --animate-float: float 6s ease-in-out infinite;
+
+  @keyframes infinite-scroll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+  }
+  @keyframes dash-orbit {
+    to { stroke-dashoffset: -60; }
+  }
+}
+
+/* ─── Hero Heading Entrance Animations ───────────────────── */
+@keyframes heroBadgeAnim {
+  0% { opacity: 0; transform: translateY(-14px) scale(0.9); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes heroTitleAnim {
+  0% { opacity: 0; transform: translateY(28px) scale(0.96); filter: blur(6px); }
+  100% { opacity: 1; transform: translateY(0) scale(1); filter: blur(0); }
+}
+
+@keyframes heroSubAnim {
+  0% { opacity: 0; transform: translateY(20px); filter: blur(4px); }
+  100% { opacity: 1; transform: translateY(0); filter: blur(0); }
+}
+
+.animate-hero-badge {
+  animation: heroBadgeAnim 0.65s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-hero-title {
+  animation: heroTitleAnim 0.85s cubic-bezier(0.16, 1, 0.3, 1) 0.1s forwards;
+  opacity: 0;
+}
+
+.animate-hero-sub {
+  animation: heroSubAnim 0.85s cubic-bezier(0.16, 1, 0.3, 1) 0.22s forwards;
+  opacity: 0;
+}
+
+.animate-dash {
+  animation: dash-orbit 3s linear infinite;
+}
+
+@keyframes scrollUpWords {
+  0%, 15% { transform: translateY(0%); }
+  20%, 35% { transform: translateY(-16.666%); }
+  40%, 55% { transform: translateY(-33.333%); }
+  60%, 75% { transform: translateY(-50%); }
+  80%, 95% { transform: translateY(-66.666%); }
+  100% { transform: translateY(-83.333%); }
+}
+
+.animate-scroll-words {
+  animation: scrollUpWords 10s ease-in-out infinite;
+}
+
+:root {
+  --background: #f0f7fa;
+  --foreground: #00263A;
+}
+
+/* Base resets */
+@media (pointer: fine) {
+  html, body, a, button, input, select, textarea, [role="button"], .cursor-pointer {
+    cursor: none !important;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: #f0f7fa;
+  color: #00263A;
+  font-family: var(--font-inter), system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-poppins), sans-serif;
+  color: inherit;
+}
+
+/* ─── Glassmorphism (light, brand-tinted) ───────────────── */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.80);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(88, 137, 162, 0.15);
+}
+
+.glass-panel-hover {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-panel-hover:hover {
+  background: rgba(255, 255, 255, 0.95);
+  border-color: rgba(9, 223, 243, 0.25);
+  transform: translateY(-6px);
+  box-shadow: 0px 20px 40px rgba(0, 38, 58, 0.08), 0px 10px 20px rgba(9, 223, 243, 0.06);
+}
+
+/* ─── Shadows ───────────────────────────────────────────── */
+.shadow-soft {
+  box-shadow: 0px 4px 30px rgba(0, 38, 58, 0.04), 0px 10px 50px rgba(88, 137, 162, 0.06);
+}
+
+.shadow-soft-hover:hover {
+  box-shadow: 0px 20px 40px rgba(0, 38, 58, 0.10), 0px 10px 20px rgba(9, 223, 243, 0.08);
+}
+
+/* ─── Brand gradient text helper ───────────────────────── */
+.text-brand-gradient {
+  background: linear-gradient(90deg, #09DFF3, #44BEFF);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ─── Horizontal scroll vignette ───────────────────────── */
+.vignette-fade {
+  pointer-events: none;
+  background: linear-gradient(90deg, #f0f7fa 0%, transparent 15%, transparent 85%, #f0f7fa 100%);
+}
+
+/* ─── Scrollbar ─────────────────────────────────────────── */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* ─── SVG dash animation ────────────────────────────────── */
+.animate-dash {
+  animation: dash-animation 6s linear infinite;
+}
+
+@keyframes dash-animation {
+  from { stroke-dashoffset: 60; }
+  to { stroke-dashoffset: 0; }
+}
+
+/* ─── Intro Logo (SVG stroke draw) ─────────────────────── */
+.NavLogo:not(:root) {
+  overflow: visible;
+}
+
+.bayleyssvg {
+  display: block;
+  margin: 0 auto;
+}
+
+#bayleys {
+  stroke: #5889A2;
+  stroke-width: 1.5px;
+  animation: logo 4.5s linear forwards;
+}
+
+@keyframes logo {
+  0% {
+    stroke-width: 2px;
+    stroke-dashoffset: 1200;
+    fill-opacity: 0;
+  }
+  45% {
+    fill-opacity: 0;
+    stroke-width: 1.5px;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    fill-opacity: 1;
+    stroke-width: 0px;
+  }
+}
+
+/* ─── Interactive Logo keyframes ────────────────────────── */
+.animate-logo-piece {
+  animation: logoPieceAnim 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-logo-shadow {
+  animation: logoShadowAnim 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-logo-name {
+  animation: logoNameAnim 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes logoPieceAnim {
+  0% { stroke-dasharray: 1000; stroke-dashoffset: 1000; fill-opacity: 0; }
+  40% { stroke-dashoffset: 0; fill-opacity: 0; }
+  100% { stroke-dashoffset: 0; fill-opacity: 1; }
+}
+
+@keyframes logoShadowAnim {
+  0% { fill-opacity: 0; }
+  40% { fill-opacity: 0; }
+  100% { fill-opacity: 1; }
+}
+
+@keyframes logoNameAnim {
+  0% { opacity: 0; transform: translate(430px, 275px); }
+  100% { opacity: 1; transform: translate(380px, 275px); }
+}
+
+/* ─── Navbar transparent mode overrides ─────────────────── */
+.navbar-transparent .nav-link {
+  color: rgba(255, 255, 255, 0.9);
+}
+.navbar-transparent .nav-link:hover {
+  color: #09DFF3;
+}
+.navbar-transparent .nav-link-active {
+  color: #09DFF3;
+}

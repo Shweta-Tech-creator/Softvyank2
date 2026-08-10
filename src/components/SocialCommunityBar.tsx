@@ -105,18 +105,18 @@ export default function SocialCommunityBar() {
         <span
           className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full"
           style={{
-            color: "#00263A",
-            background: "rgba(9, 223, 243, 0.12)",
-            border: "1px solid rgba(9, 223, 243, 0.28)",
+            color: "#3A3A3A",
+            background: "rgba(255, 118, 37, 0.12)",
+            border: "1px solid rgba(255, 118, 37, 0.28)",
           }}
         >
-          <Sparkles className="w-3.5 h-3.5" style={{ color: "#09DFF3" }} />
+          <Sparkles className="w-3.5 h-3.5" style={{ color: "#FF7625" }} />
           Join Our Engineering Community
         </span>
-        <h2 className="text-3xl md:text-4xl font-extrabold font-poppins text-[#00263A] leading-tight">
+        <h2 className="text-3xl md:text-4xl font-extrabold font-poppins text-[#3A3A3A] leading-tight">
           Connect across our global developer hubs
         </h2>
-        <p className="text-sm font-inter text-[#466D81]">
+        <p className="text-sm font-inter text-[#6B6B6B]">
           Explore open-source repos, architectural design kits, tech keynotes, and live dev discussions.
         </p>
       </div>
@@ -169,20 +169,20 @@ export default function SocialCommunityBar() {
               </div>
 
               {/* Title & Handle */}
-              <h3 className="text-xl font-bold font-poppins text-[#00263A] group-hover:text-black transition-colors flex items-center gap-1.5">
+              <h3 className="text-xl font-bold font-poppins text-[#3A3A3A] group-hover:text-black transition-colors flex items-center gap-1.5">
                 {platform.name}
                 <ArrowUpRight
                   className="w-4 h-4 opacity-70 group-hover:opacity-100 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                   style={{ color: platform.color }}
                 />
               </h3>
-              <p className="text-xs font-mono font-medium text-[#466D81] mt-1">
+              <p className="text-xs font-mono font-medium text-[#6B6B6B] mt-1">
                 {platform.handle}
               </p>
             </div>
 
             {/* Bottom Action Footer */}
-            <div className="pt-6 mt-4 border-t border-gray-100/80 flex items-center justify-between text-xs font-semibold text-[#00263A]">
+            <div className="pt-6 mt-4 border-t border-gray-100/80 flex items-center justify-between text-xs font-semibold text-[#3A3A3A]">
               <span className="group-hover:underline flex items-center gap-1">
                 Visit Community Hub
               </span>
@@ -196,8 +196,8 @@ export default function SocialCommunityBar() {
                 }}
                 className="px-2.5 py-1 rounded-lg text-[11px] font-bold transition-all hover:scale-105 active:scale-95"
                 style={{
-                  background: copiedIndex === idx ? "#10B981" : "rgba(0, 38, 58, 0.06)",
-                  color: copiedIndex === idx ? "#ffffff" : "#00263A",
+                  background: copiedIndex === idx ? "#10B981" : "rgba(58, 58, 58, 0.06)",
+                  color: copiedIndex === idx ? "#ffffff" : "#3A3A3A",
                 }}
               >
                 {copiedIndex === idx ? "Handle Copied!" : "Copy Handle"}

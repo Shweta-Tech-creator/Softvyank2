@@ -81,7 +81,7 @@ export default function CustomCursor() {
     <div className="hidden md:block">
       {/* ── Central Sharp Pointer Dot ──────────────────────────── */}
       <div
-        className="fixed top-0 left-0 w-3 h-3 rounded-full bg-[#09DFF3] pointer-events-none z-[9999] transform -translate-x-1/2 -translate-y-1/2 shadow-[0_0_12px_#09DFF3]"
+        className="fixed top-0 left-0 w-3 h-3 rounded-full bg-[#FF7625] pointer-events-none z-[9999] transform -translate-x-1/2 -translate-y-1/2 shadow-[0_0_12px_#FF7625]"
         style={{
           left: `${position.x}px`,
           top: `${position.y}px`,
@@ -96,10 +96,10 @@ export default function CustomCursor() {
         style={{
           left: `${trailingPos.x}px`,
           top: `${trailingPos.y}px`,
-          borderColor: isHovered ? "#09DFF3" : "rgba(9, 223, 243, 0.45)",
-          background: isHovered ? "rgba(9, 223, 243, 0.15)" : "transparent",
+          borderColor: isHovered ? "#FF7625" : "rgba(255, 118, 37, 0.45)",
+          background: isHovered ? "rgba(255, 118, 37, 0.15)" : "transparent",
           transform: `translate(-50%, -50%) scale(${isClicked ? 0.7 : isHovered ? 1.7 : 1})`,
-          boxShadow: isHovered ? "0 0 24px rgba(9, 223, 243, 0.4)" : "none",
+          boxShadow: isHovered ? "0 0 24px rgba(255, 118, 37, 0.4)" : "none",
           transition: "transform 0.2s ease-out, background 0.2s ease, border-color 0.2s ease",
         }}
       />

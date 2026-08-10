@@ -57,13 +57,13 @@ export default function Home() {
       title: "Security-First Paradigm",
       description: "We bake encryption, penetration-testing audits, and IAM protocols straight into the foundational architecture of every build.",
       Icon: ShieldCheck,
-      color: "#09DFF3",
+      color: "#FF7625",
     },
     {
       title: "High Performance Engines",
       description: "Our web platforms boast Sub-second load speeds, scoring 95+ in Google Lighthouse and Core Web Vitals natively.",
       Icon: Zap,
-      color: "#44BEFF",
+      color: "#FF9A5C",
     },
     {
       title: "Dedicated Engineering Squads",
@@ -131,11 +131,11 @@ export default function Home() {
           {/* ── 2. Colorful Infinite Tech Stack Marquee ───────────────── */}
           <section className="w-full">
             <div className="max-w-7xl mx-auto px-6 lg:px-8 mb-6 flex items-center justify-between flex-wrap gap-4">
-              <span className="text-xs font-bold uppercase tracking-wider font-mono text-[#00263A] flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-[#09DFF3] animate-ping" />
+              <span className="text-xs font-bold uppercase tracking-wider font-mono text-[#3A3A3A] flex items-center gap-2">
+                <span className="w-2 h-2 rounded-full bg-[#FF7625] animate-ping" />
                 Enterprise Technology Ecosystem
               </span>
-              <span className="text-xs font-mono text-[#466D81]">
+              <span className="text-xs font-mono text-[#6B6B6B]">
                 Zero Tech Debt &bull; 100% Type-Safe Standard
               </span>
             </div>
@@ -151,21 +151,21 @@ export default function Home() {
                 <span
                   className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full shadow-sm"
                   style={{
-                    color: "#00263A",
-                    background: "rgba(9, 223, 243, 0.12)",
-                    border: "1px solid rgba(9, 223, 243, 0.28)",
+                    color: "#3A3A3A",
+                    background: "rgba(255, 118, 37, 0.12)",
+                    border: "1px solid rgba(255, 118, 37, 0.28)",
                   }}
                 >
-                  <Sparkles className="w-3.5 h-3.5 text-[#09DFF3]" />
+                  <Sparkles className="w-3.5 h-3.5 text-[#FF7625]" />
                   Who We Are
                 </span>
 
-                <h2 className="text-3xl md:text-5xl font-extrabold font-poppins text-[#00263A] leading-tight">
+                <h2 className="text-3xl md:text-5xl font-extrabold font-poppins text-[#3A3A3A] leading-tight">
                   We translate complex operations into{" "}
                   <span className="text-brand-gradient">clean digital platforms</span>.
                 </h2>
 
-                <div className="space-y-4 text-base leading-relaxed text-[#466D81] font-inter">
+                <div className="space-y-4 text-base leading-relaxed text-[#6B6B6B] font-inter">
                   <p>
                     Founded by veteran systems architects and product designers, Softvyank bridges the gap between high-performance software architecture and intuitive human experiences.
                   </p>
@@ -178,24 +178,24 @@ export default function Home() {
                 <div className="grid grid-cols-3 gap-4 pt-2">
                   <div
                     className="p-4 rounded-2xl shadow-soft hover:shadow-md transition-all border animate-float"
-                    style={{ background: "rgba(255,255,255,0.9)", borderColor: "rgba(9,223,243,0.25)", animationDuration: "5s" }}
+                    style={{ background: "rgba(255,255,255,0.9)", borderColor: "rgba(255, 118, 37,0.25)", animationDuration: "5s" }}
                   >
-                    <span className="text-2xl font-extrabold font-poppins text-[#00263A] block">150+</span>
-                    <span className="text-[11px] font-inter text-[#466D81] font-medium block">Apps Deployed</span>
+                    <span className="text-2xl font-extrabold font-poppins text-[#3A3A3A] block">150+</span>
+                    <span className="text-[11px] font-inter text-[#6B6B6B] font-medium block">Apps Deployed</span>
                   </div>
                   <div
                     className="p-4 rounded-2xl shadow-soft hover:shadow-md transition-all border animate-float"
-                    style={{ background: "rgba(255,255,255,0.9)", borderColor: "rgba(9,223,243,0.25)", animationDuration: "6s", animationDelay: "1s" }}
+                    style={{ background: "rgba(255,255,255,0.9)", borderColor: "rgba(255, 118, 37,0.25)", animationDuration: "6s", animationDelay: "1s" }}
                   >
-                    <span className="text-2xl font-extrabold font-poppins text-[#09DFF3] block">&lt;14ms</span>
-                    <span className="text-[11px] font-inter text-[#466D81] font-medium block">API Latency</span>
+                    <span className="text-2xl font-extrabold font-poppins text-[#FF7625] block">&lt;14ms</span>
+                    <span className="text-[11px] font-inter text-[#6B6B6B] font-medium block">API Latency</span>
                   </div>
                   <div
                     className="p-4 rounded-2xl shadow-soft hover:shadow-md transition-all border animate-float"
-                    style={{ background: "rgba(255,255,255,0.9)", borderColor: "rgba(9,223,243,0.25)", animationDuration: "5.5s", animationDelay: "2s" }}
+                    style={{ background: "rgba(255,255,255,0.9)", borderColor: "rgba(255, 118, 37,0.25)", animationDuration: "5.5s", animationDelay: "2s" }}
                   >
                     <span className="text-2xl font-extrabold font-poppins text-[#10B981] block">99.99%</span>
-                    <span className="text-[11px] font-inter text-[#466D81] font-medium block">Target Uptime</span>
+                    <span className="text-[11px] font-inter text-[#6B6B6B] font-medium block">Target Uptime</span>
                   </div>
                 </div>
 
@@ -211,17 +211,17 @@ export default function Home() {
                 <div
                   className="w-full max-w-[480px] rounded-3xl p-8 shadow-2xl relative overflow-hidden text-white border border-cyan-500/30 animate-float"
                   style={{
-                    background: "linear-gradient(135deg, #00263A 0%, #001824 70%, #003554 100%)",
+                    background: "linear-gradient(135deg, #3A3A3A 0%, #1A1A1A 70%, #003554 100%)",
                     animationDuration: "7s",
                   }}
                 >
                   {/* Ambient Glow */}
-                  <div className="absolute w-64 h-64 rounded-full bg-[#09DFF3]/20 blur-[100px] top-0 right-0 pointer-events-none" />
+                  <div className="absolute w-64 h-64 rounded-full bg-[#FF7625]/20 blur-[100px] top-0 right-0 pointer-events-none" />
 
                   {/* Header */}
                   <div className="flex items-center justify-between border-b border-white/10 pb-4 mb-6">
                     <div className="flex items-center space-x-2">
-                      <span className="w-2.5 h-2.5 rounded-full bg-[#09DFF3] animate-ping" />
+                      <span className="w-2.5 h-2.5 rounded-full bg-[#FF7625] animate-ping" />
                       <span className="text-xs font-mono font-bold text-cyan-200 uppercase tracking-widest">
                         Softvyank Core Engine
                       </span>
@@ -235,7 +235,7 @@ export default function Home() {
                   <div className="space-y-4 mb-8">
                     <div className="p-4 rounded-2xl bg-white/10 border border-white/15 backdrop-blur-md flex items-center justify-between transform hover:translate-x-2 transition-transform">
                       <div className="flex items-center space-x-3">
-                        <div className="w-10 h-10 rounded-xl bg-[#09DFF3]/20 flex items-center justify-center text-[#09DFF3]">
+                        <div className="w-10 h-10 rounded-xl bg-[#FF7625]/20 flex items-center justify-center text-[#FF7625]">
                           <Code2 className="w-5 h-5" />
                         </div>
                         <div>
@@ -243,7 +243,7 @@ export default function Home() {
                           <p className="text-xs text-slate-300">100% TypeScript compile-time safety</p>
                         </div>
                       </div>
-                      <span className="text-xs font-mono font-bold text-[#09DFF3]">Passed</span>
+                      <span className="text-xs font-mono font-bold text-[#FF7625]">Passed</span>
                     </div>
 
                     <div className="p-4 rounded-2xl bg-white/10 border border-white/15 backdrop-blur-md flex items-center justify-between transform translate-x-3 hover:translate-x-4 transition-transform">
@@ -276,7 +276,7 @@ export default function Home() {
                   {/* Live Status Bar */}
                   <div className="pt-4 border-t border-white/10 flex items-center justify-between text-xs font-mono text-slate-300">
                     <span>Engineering Parity: <strong className="text-white">100% In-House</strong></span>
-                    <span className="text-[#09DFF3] font-bold">Zero Gatekeeping</span>
+                    <span className="text-[#FF7625] font-bold">Zero Gatekeeping</span>
                   </div>
                 </div>
               </div>
@@ -299,18 +299,18 @@ export default function Home() {
                   <span
                     className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full shadow-sm"
                     style={{
-                      color: "#00263A",
-                      background: "rgba(9, 223, 243, 0.12)",
-                      border: "1px solid rgba(9, 223, 243, 0.28)",
+                      color: "#3A3A3A",
+                      background: "rgba(255, 118, 37, 0.12)",
+                      border: "1px solid rgba(255, 118, 37, 0.28)",
                     }}
                   >
-                    <ShieldCheck className="w-3.5 h-3.5 text-[#09DFF3]" />
+                    <ShieldCheck className="w-3.5 h-3.5 text-[#FF7625]" />
                     The Softvyank Advantage
                   </span>
-                  <h2 className="text-3xl md:text-5xl font-extrabold font-poppins text-[#00263A] leading-tight">
+                  <h2 className="text-3xl md:text-5xl font-extrabold font-poppins text-[#3A3A3A] leading-tight">
                     Why Global Brands Trust Us
                   </h2>
-                  <p className="text-sm md:text-base text-[#466D81] font-inter">
+                  <p className="text-sm md:text-base text-[#6B6B6B] font-inter">
                     We design clean code and intuitive experiences engineered for enterprise longevity.
                   </p>
                 </div>
@@ -334,10 +334,10 @@ export default function Home() {
                           <PropIcon className="w-6 h-6" />
                         </div>
                         <div>
-                          <h3 className="text-lg font-bold font-poppins text-[#00263A] mb-1 group-hover:text-[#09DFF3] transition-colors">
+                          <h3 className="text-lg font-bold font-poppins text-[#3A3A3A] mb-1 group-hover:text-[#FF7625] transition-colors">
                             {prop.title}
                           </h3>
-                          <p className="text-sm text-[#466D81] font-inter leading-relaxed">
+                          <p className="text-sm text-[#6B6B6B] font-inter leading-relaxed">
                             {prop.description}
                           </p>
                         </div>
@@ -353,31 +353,31 @@ export default function Home() {
                   className="w-full max-w-[480px] p-8 rounded-3xl shadow-2xl space-y-6 relative overflow-hidden border"
                   style={{
                     background: "rgba(255, 255, 255, 0.92)",
-                    borderColor: "rgba(9, 223, 243, 0.25)",
+                    borderColor: "rgba(255, 118, 37, 0.25)",
                     backdropFilter: "blur(16px)",
                   }}
                 >
                   {/* Card Header */}
                   <div className="flex items-center justify-between border-b border-gray-100 pb-4">
                     <div>
-                      <h3 className="text-xl font-bold font-poppins text-[#00263A]">
+                      <h3 className="text-xl font-bold font-poppins text-[#3A3A3A]">
                         Quality Compliance Checklist
                       </h3>
-                      <p className="text-xs text-[#466D81] font-mono mt-0.5">Automated CI/CD Scans Enabled</p>
+                      <p className="text-xs text-[#6B6B6B] font-mono mt-0.5">Automated CI/CD Scans Enabled</p>
                     </div>
-                    <div className="w-10 h-10 rounded-2xl bg-[#09DFF3]/15 flex items-center justify-center text-[#09DFF3] border border-[#09DFF3]/30">
-                      <Star className="w-5 h-5 fill-[#09DFF3]" />
+                    <div className="w-10 h-10 rounded-2xl bg-[#FF7625]/15 flex items-center justify-center text-[#FF7625] border border-[#FF7625]/30">
+                      <Star className="w-5 h-5 fill-[#FF7625]" />
                     </div>
                   </div>
 
                   {/* Progress Bar */}
                   <div className="space-y-2">
-                    <div className="flex justify-between text-xs font-mono font-bold text-[#00263A]">
+                    <div className="flex justify-between text-xs font-mono font-bold text-[#3A3A3A]">
                       <span>Compliance Score</span>
                       <span className="text-[#10B981]">100% Passed</span>
                     </div>
                     <div className="w-full h-2.5 rounded-full bg-slate-100 overflow-hidden p-0.5 border border-slate-200">
-                      <div className="h-full rounded-full bg-gradient-to-r from-[#09DFF3] to-[#10B981] w-full animate-pulse" />
+                      <div className="h-full rounded-full bg-gradient-to-r from-[#FF7625] to-[#10B981] w-full animate-pulse" />
                     </div>
                   </div>
 
@@ -392,7 +392,7 @@ export default function Home() {
                     ].map((item) => (
                       <div
                         key={item}
-                        className="flex items-center space-x-3 text-sm text-[#00263A] font-inter p-2.5 rounded-xl bg-slate-50 border border-slate-100 transition-all hover:bg-white hover:shadow-sm"
+                        className="flex items-center space-x-3 text-sm text-[#3A3A3A] font-inter p-2.5 rounded-xl bg-slate-50 border border-slate-100 transition-all hover:bg-white hover:shadow-sm"
                       >
                         <CheckCircle2 className="w-5 h-5 text-[#10B981] flex-shrink-0" />
                         <span className="font-semibold">{item}</span>
@@ -410,18 +410,18 @@ export default function Home() {
               <span
                 className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full shadow-sm"
                 style={{
-                  color: "#00263A",
-                  background: "rgba(9, 223, 243, 0.12)",
-                  border: "1px solid rgba(9, 223, 243, 0.28)",
+                  color: "#3A3A3A",
+                  background: "rgba(255, 118, 37, 0.12)",
+                  border: "1px solid rgba(255, 118, 37, 0.28)",
                 }}
               >
-                <Activity className="w-3.5 h-3.5 text-[#09DFF3]" />
+                <Activity className="w-3.5 h-3.5 text-[#FF7625]" />
                 Our Methods
               </span>
-              <h2 className="text-3xl md:text-5xl font-extrabold font-poppins text-[#00263A] leading-tight">
+              <h2 className="text-3xl md:text-5xl font-extrabold font-poppins text-[#3A3A3A] leading-tight">
                 How We Build Premium Software
               </h2>
-              <p className="text-sm md:text-base text-[#466D81] font-inter">
+              <p className="text-sm md:text-base text-[#6B6B6B] font-inter">
                 A collaborative, high-velocity roadmap designed to deliver value from sprint one.
               </p>
             </div>
@@ -436,18 +436,18 @@ export default function Home() {
                 <span
                   className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full shadow-sm"
                   style={{
-                    color: "#00263A",
-                    background: "rgba(9, 223, 243, 0.12)",
-                    border: "1px solid rgba(9, 223, 243, 0.28)",
+                    color: "#3A3A3A",
+                    background: "rgba(255, 118, 37, 0.12)",
+                    border: "1px solid rgba(255, 118, 37, 0.28)",
                   }}
                 >
-                  <Globe2 className="w-3.5 h-3.5 text-[#09DFF3]" />
+                  <Globe2 className="w-3.5 h-3.5 text-[#FF7625]" />
                   Proof of Work
                 </span>
-                <h2 className="text-3xl md:text-5xl font-extrabold font-poppins text-[#00263A] leading-tight">
+                <h2 className="text-3xl md:text-5xl font-extrabold font-poppins text-[#3A3A3A] leading-tight">
                   Featured Case Studies
                 </h2>
-                <p className="text-sm md:text-base text-[#466D81] font-inter">
+                <p className="text-sm md:text-base text-[#6B6B6B] font-inter">
                   Explore platforms engineered for fintech leaders, logistics hubs, and enterprise clients.
                 </p>
               </div>
@@ -483,18 +483,18 @@ export default function Home() {
               <span
                 className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full shadow-sm"
                 style={{
-                  color: "#00263A",
-                  background: "rgba(9, 223, 243, 0.12)",
-                  border: "1px solid rgba(9, 223, 243, 0.28)",
+                  color: "#3A3A3A",
+                  background: "rgba(255, 118, 37, 0.12)",
+                  border: "1px solid rgba(255, 118, 37, 0.28)",
                 }}
               >
-                <Star className="w-3.5 h-3.5 fill-[#09DFF3] text-[#09DFF3]" />
+                <Star className="w-3.5 h-3.5 fill-[#FF7625] text-[#FF7625]" />
                 Client Success
               </span>
-              <h2 className="text-3xl md:text-5xl font-extrabold font-poppins text-[#00263A] leading-tight">
+              <h2 className="text-3xl md:text-5xl font-extrabold font-poppins text-[#3A3A3A] leading-tight">
                 What Our Partners Say
               </h2>
-              <p className="text-sm md:text-base text-[#466D81] font-inter">
+              <p className="text-sm md:text-base text-[#6B6B6B] font-inter">
                 Hear from product leaders and founders who scale their engineering capacity with us.
               </p>
             </div>
@@ -517,17 +517,17 @@ export default function Home() {
             <div
               className="rounded-3xl text-white p-12 md:p-16 text-center space-y-8 relative overflow-hidden shadow-2xl border border-cyan-500/30"
               style={{
-                background: "linear-gradient(135deg, #00263A 0%, #001824 60%, #003554 100%)",
+                background: "linear-gradient(135deg, #3A3A3A 0%, #1A1A1A 60%, #003554 100%)",
               }}
             >
               {/* Background Glow Blobs */}
               <div
                 className="absolute rounded-full blur-[140px] top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none"
-                style={{ width: "360px", height: "360px", background: "rgba(9,223,243,0.18)" }}
+                style={{ width: "360px", height: "360px", background: "rgba(255, 118, 37,0.18)" }}
               />
               <div
                 className="absolute top-0 left-1/2 -translate-x-1/2 h-[3px] w-48 rounded-full"
-                style={{ background: "linear-gradient(90deg, transparent, #09DFF3, transparent)" }}
+                style={{ background: "linear-gradient(90deg, transparent, #FF7625, transparent)" }}
               />
 
               <div className="relative z-10 max-w-3xl mx-auto space-y-6">

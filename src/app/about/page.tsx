@@ -100,7 +100,7 @@ const steps = [
   },
 ];
 
-const accentColor = "#09DFF3";
+const accentColor = "#FF7625";
 
 export default function AboutPage() {
   const [currentStep, setCurrentStep] = useState(1);
@@ -126,7 +126,7 @@ export default function AboutPage() {
   };
 
   return (
-    <div className="relative bg-[#001824] text-white select-none">
+    <div className="relative bg-[#1A1A1A] text-white select-none">
       {/* Invisible scroll height */}
       <ul className="relative z-0">
         {Array.from({ length: STEPS }).map((_, i) => (
@@ -151,8 +151,8 @@ export default function AboutPage() {
               style={{ transform: `scale(${step.imgScale})` }}
             />
             {/* Vignette */}
-            <div className="absolute inset-0 bg-gradient-to-r from-[#001824]/95 via-[#001824]/70 to-[#001824]/40" />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#001824]/90 via-transparent to-[#001824]/60" />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#1A1A1A]/95 via-[#1A1A1A]/70 to-[#1A1A1A]/40" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#1A1A1A]/90 via-transparent to-[#1A1A1A]/60" />
           </div>
         ))}
 
@@ -170,8 +170,8 @@ export default function AboutPage() {
               className="inline-flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-[0.2em] sm:tracking-[0.25em] px-4 sm:px-5 py-2 rounded-full animate-hero-badge"
               style={{
                 color: accentColor,
-                background: "rgba(9,223,243,0.1)",
-                border: "1px solid rgba(9,223,243,0.3)",
+                background: "rgba(255, 118, 37,0.1)",
+                border: "1px solid rgba(255, 118, 37,0.3)",
               }}
             >
               <Sparkles className="w-3 h-3 animate-pulse" />
@@ -180,7 +180,7 @@ export default function AboutPage() {
 
             <h1 className="text-5xl sm:text-7xl md:text-[9rem] lg:text-[10rem] font-black font-poppins text-white tracking-tighter leading-none animate-hero-title">
               ABOUT<br />
-              <span style={{ WebkitTextStroke: "2px rgba(9,223,243,0.6)", color: "transparent" }}>
+              <span style={{ WebkitTextStroke: "2px rgba(255, 118, 37,0.6)", color: "transparent" }}>
                 US
               </span>
             </h1>
@@ -190,12 +190,12 @@ export default function AboutPage() {
             </p>
 
             <div className="flex flex-col items-center gap-3 pt-4 sm:pt-6 animate-hero-sub">
-              <span className="text-[10px] sm:text-[11px] font-mono text-[#09DFF3]/70 uppercase tracking-[0.3em]">
+              <span className="text-[10px] sm:text-[11px] font-mono text-[#FF7625]/70 uppercase tracking-[0.3em]">
                 Scroll to reveal our story
               </span>
               <div className="flex flex-col items-center gap-1 animate-bounce">
-                <div className="w-px h-8 bg-gradient-to-b from-transparent to-[#09DFF3]" />
-                <span className="text-xl text-[#09DFF3]">↓</span>
+                <div className="w-px h-8 bg-gradient-to-b from-transparent to-[#FF7625]" />
+                <span className="text-xl text-[#FF7625]">↓</span>
               </div>
             </div>
           </div>
@@ -331,9 +331,9 @@ export default function AboutPage() {
                 href="/contact"
                 className="inline-flex items-center gap-3 text-sm font-bold font-poppins px-8 py-4 rounded-full transition-all duration-300 shadow-2xl group"
                 style={{
-                  background: "linear-gradient(135deg, #09DFF3, #44BEFF)",
-                  color: "#00263A",
-                  boxShadow: "0 0 36px rgba(9,223,243,0.45)",
+                  background: "linear-gradient(135deg, #FF7625, #FF9A5C)",
+                  color: "#FFFFFF",
+                  boxShadow: "0 0 36px rgba(255,118,37,0.45)",
                 }}
               >
                 Book Free Consultation
@@ -342,7 +342,7 @@ export default function AboutPage() {
               <Link
                 href="/services"
                 className="inline-flex items-center gap-3 text-sm font-bold font-poppins px-8 py-4 rounded-full transition-all duration-300 border text-white hover:bg-white/10"
-                style={{ borderColor: "rgba(9,223,243,0.4)" }}
+                style={{ borderColor: "rgba(255, 118, 37,0.4)" }}
               >
                 View Our Services
               </Link>
@@ -354,7 +354,7 @@ export default function AboutPage() {
 
         {/* ── Top-Right Step Tracker ─────────────────────────────── */}
         <div className="fixed top-24 right-8 z-50 pointer-events-none text-right space-y-2">
-          <span className="text-[10px] font-mono uppercase tracking-[0.25em] text-[#09DFF3]/60 block">
+          <span className="text-[10px] font-mono uppercase tracking-[0.25em] text-[#FF7625]/60 block">
             {currentStep < 2 ? "Intro" : steps[currentStep - 1].subheading ?? "Story"}
           </span>
           <span className="text-[10px] font-mono text-slate-600 block">

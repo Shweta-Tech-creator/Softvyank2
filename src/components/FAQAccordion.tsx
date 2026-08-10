@@ -23,17 +23,17 @@ export default function FAQAccordion({ question, answer, index, category, isOpen
   }, [isOpen]);
 
   const categoryColors: Record<string, string> = {
-    General: "#09DFF3",
-    Services: "#44BEFF",
+    General: "#FF7625",
+    Services: "#FF9A5C",
     Cloud: "#8B5CF6",
     Support: "#10B981",
   };
-  const accent = categoryColors[category] ?? "#09DFF3";
+  const accent = categoryColors[category] ?? "#FF7625";
 
   return (
     <div
       className="group relative border-b transition-all duration-300"
-      style={{ borderColor: isOpen ? `${accent}30` : "rgba(0,38,58,0.07)" }}
+      style={{ borderColor: isOpen ? `${accent}30` : "rgba(58, 58, 58, 0.07)" }}
     >
       {/* Animated left accent bar */}
       <div
@@ -52,8 +52,8 @@ export default function FAQAccordion({ question, answer, index, category, isOpen
         <span
           className="flex-shrink-0 w-8 h-8 rounded-full text-xs font-black font-mono flex items-center justify-center transition-all duration-300 mt-0.5"
           style={{
-            background: isOpen ? accent : "rgba(0,38,58,0.06)",
-            color: isOpen ? "#001824" : "rgba(0,38,58,0.35)",
+            background: isOpen ? accent : "rgba(58, 58, 58, 0.06)",
+            color: isOpen ? "#1A1A1A" : "rgba(58, 58, 58, 0.35)",
           }}
         >
           {String(index + 1).padStart(2, "0")}
@@ -62,7 +62,7 @@ export default function FAQAccordion({ question, answer, index, category, isOpen
         {/* Question text */}
         <span
           className="flex-1 text-base md:text-lg font-bold font-poppins leading-snug transition-colors duration-300"
-          style={{ color: isOpen ? "#00263A" : "#334155" }}
+          style={{ color: isOpen ? "#3A3A3A" : "#334155" }}
         >
           {question}
         </span>
@@ -71,8 +71,8 @@ export default function FAQAccordion({ question, answer, index, category, isOpen
         <span
           className="flex-shrink-0 w-8 h-8 rounded-full flex items-center justify-center transition-all duration-300 mt-0.5"
           style={{
-            background: isOpen ? `${accent}15` : "rgba(0,38,58,0.04)",
-            border: `1px solid ${isOpen ? `${accent}40` : "rgba(0,38,58,0.1)"}`,
+            background: isOpen ? `${accent}15` : "rgba(58, 58, 58, 0.04)",
+            border: `1px solid ${isOpen ? `${accent}40` : "rgba(58, 58, 58, 0.1)"}`,
           }}
         >
           {isOpen

@@ -28,7 +28,7 @@ const offices = [
   { city: "Munich", flag: "🇩🇪", address: "Theresienhöhe 28, 80339 München", phone: "+49 (89) 2444 0800", hours: "9 AM – 6 PM CET", coords: "48.1°N / 11.5°E", left: "57%", top: "32%" },
 ];
 
-const accent = "#09DFF3";
+const accent = "#FF7625";
 
 // ── Contact Form ───────────────────────────────────────────────────────────
 function ContactForm() {
@@ -38,7 +38,7 @@ function ContactForm() {
 
   const inputClass = (field: string) =>
     `w-full px-4 py-3.5 rounded-xl text-sm font-inter text-slate-700 placeholder-slate-400 focus:outline-none transition-all duration-300 bg-slate-50 border ${
-      focused === field ? "border-[#09DFF3] shadow-[0_0_0_3px_rgba(9,223,243,0.12)]" : "border-slate-200 hover:border-slate-300"
+      focused === field ? "border-[#FF7625] shadow-[0_0_0_3px_rgba(255,118,37,0.12)]" : "border-slate-200 hover:border-slate-300"
     }`;
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -113,7 +113,7 @@ function ContactForm() {
               className="inline-flex items-center gap-1.5 text-xs font-bold px-4 py-2 rounded-full border transition-all duration-300"
               style={{
                 background: form.projectType === t.name ? accent : "#f1f5f9",
-                color: form.projectType === t.name ? "#001824" : "#64748b",
+                color: form.projectType === t.name ? "#1A1A1A" : "#64748b",
                 borderColor: form.projectType === t.name ? accent : "#e2e8f0",
                 boxShadow: form.projectType === t.name ? `0 0 16px ${accent}40` : "none",
               }}
@@ -129,10 +129,10 @@ function ContactForm() {
         <label className="text-[10px] font-bold font-mono uppercase tracking-widest text-slate-500">Project Budget</label>
         <select value={form.budget}
           onChange={(e) => setForm({ ...form, budget: e.target.value })}
-          className="w-full px-4 py-3.5 rounded-xl text-sm font-inter text-slate-700 bg-slate-50 border border-slate-200 hover:border-slate-300 focus:border-[#09DFF3] focus:outline-none transition-all duration-300 cursor-pointer"
+          className="w-full px-4 py-3.5 rounded-xl text-sm font-inter text-slate-700 bg-slate-50 border border-slate-200 hover:border-slate-300 focus:border-[#FF7625] focus:outline-none transition-all duration-300 cursor-pointer"
           style={{ colorScheme: "light" }}
         >
-          <option value="" disabled style={{ background: "#001824" }}>Select a budget range</option>
+          <option value="" disabled style={{ background: "#1A1A1A" }}>Select a budget range</option>
           {budgets.map((b) => <option key={b.range} value={b.range} style={{ background: "#fff", color: "#334155" }}>{b.range}</option>)}
         </select>
       </div>
@@ -151,7 +151,7 @@ function ContactForm() {
       {/* Submit */}
       <button type="submit"
         className="w-full inline-flex items-center justify-center gap-3 text-sm font-bold font-poppins py-4 rounded-xl transition-all duration-300 group relative overflow-hidden"
-        style={{ background: `linear-gradient(135deg, #09DFF3, #44BEFF)`, color: "#001824", boxShadow: "0 0 32px rgba(9,223,243,0.35)" }}
+        style={{ background: `linear-gradient(135deg, #FF7625, #FF9A5C)`, color: "#1A1A1A", boxShadow: "0 0 32px rgba(255, 118, 37,0.35)" }}
       >
         <Send className="w-4 h-4" />
         Send to Engineering Team
@@ -183,13 +183,13 @@ export default function Contact() {
         {/* ── Hero ──────────────────────────────────────────────── */}
         <section className="text-center max-w-4xl mx-auto space-y-7 px-4 sm:px-6">
           <span className="inline-flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-[0.25em] px-4 py-1.5 rounded-full animate-hero-badge"
-            style={{ color: "#00263A", background: "rgba(9,223,243,0.1)", border: "1px solid rgba(9,223,243,0.25)" }}>
-            <Sparkles className="w-3.5 h-3.5 animate-pulse" />
+            style={{ color: "#3A3A3A", background: "rgba(255,118,37,0.1)", border: "1px solid rgba(255,118,37,0.25)" }}>
+            <Sparkles className="w-3.5 h-3.5 animate-pulse text-[#FF7625]" />
             Start a Conversation
           </span>
-          <h1 className="text-4xl sm:text-5xl md:text-7xl font-black font-poppins text-[#00263A] leading-[1.08] tracking-tight animate-hero-title">
+          <h1 className="text-4xl sm:text-5xl md:text-7xl font-black font-poppins text-[#3A3A3A] leading-[1.08] tracking-tight animate-hero-title">
             Let&apos;s Build Something<br />
-            <span style={{ color: "#09DFF3" }}>Extraordinary.</span>
+            <span style={{ color: "#FF7625" }}>Extraordinary.</span>
           </h1>
           <p className="text-sm sm:text-base md:text-xl text-slate-500 font-inter leading-relaxed max-w-2xl mx-auto animate-hero-sub">
             Whether you have a full brief or just an idea — our senior architects are ready to scope, plan, and build with you.
@@ -216,7 +216,7 @@ export default function Contact() {
           {/* Contact Form */}
           <div className="lg:col-span-7 rounded-3xl p-8 md:p-10 bg-white shadow-xl border border-slate-100">
             <div className="mb-8 space-y-2">
-              <h2 className="text-2xl font-extrabold font-poppins text-[#00263A]">Send Us a Brief</h2>
+              <h2 className="text-2xl font-extrabold font-poppins text-[#3A3A3A]">Send Us a Brief</h2>
               <p className="text-sm text-slate-400 font-inter">We read every submission personally. No auto-replies.</p>
             </div>
             <ContactForm />
@@ -231,34 +231,34 @@ export default function Contact() {
 
               <a href="mailto:build@softvyank.com" className="flex items-center gap-4 p-4 rounded-2xl group transition-all duration-300 hover:bg-slate-100">
                 <div className="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0"
-                  style={{ background: "rgba(9,223,243,0.1)", border: "1px solid rgba(9,223,243,0.2)" }}>
+                  style={{ background: "rgba(255,118,37,0.1)", border: "1px solid rgba(255,118,37,0.2)" }}>
                   <Mail className="w-4.5 h-4.5" style={{ color: accent }} />
                 </div>
                 <div className="flex-1 min-w-0">
                   <p className="text-[10px] font-mono uppercase tracking-widest text-slate-400">Business & Scoping</p>
-                  <p className="text-sm font-bold text-[#00263A] truncate group-hover:text-[#09DFF3] transition-colors">build@softvyank.com</p>
+                  <p className="text-sm font-bold text-[#3A3A3A] truncate group-hover:text-[#FF7625] transition-colors">build@softvyank.com</p>
                 </div>
-                <ArrowRight className="w-4 h-4 text-slate-600 group-hover:text-[#09DFF3] transition-all group-hover:translate-x-1" />
+                <ArrowRight className="w-4 h-4 text-slate-600 group-hover:text-[#FF7625] transition-all group-hover:translate-x-1" />
               </a>
 
               <a href="tel:+12125550190" className="flex items-center gap-4 p-4 rounded-2xl group transition-all duration-300 hover:bg-slate-100">
                 <div className="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0"
-                  style={{ background: "rgba(68,190,255,0.1)", border: "1px solid rgba(68,190,255,0.2)" }}>
-                  <Phone className="w-4.5 h-4.5 text-[#44BEFF]" />
+                  style={{ background: "rgba(255,154,92,0.1)", border: "1px solid rgba(255,154,92,0.2)" }}>
+                  <Phone className="w-4.5 h-4.5 text-[#FF7625]" />
                 </div>
                 <div className="flex-1">
                   <p className="text-[10px] font-mono uppercase tracking-widest text-slate-400">Coordinator Hotline</p>
-                  <p className="text-sm font-bold text-[#00263A] group-hover:text-[#44BEFF] transition-colors">+1 (212) 555-0190</p>
+                  <p className="text-sm font-bold text-[#3A3A3A] group-hover:text-[#FF7625] transition-colors">+1 (212) 555-0190</p>
                 </div>
-                <ArrowRight className="w-4 h-4 text-slate-600 group-hover:text-[#44BEFF] transition-all group-hover:translate-x-1" />
+                <ArrowRight className="w-4 h-4 text-slate-600 group-hover:text-[#FF7625] transition-all group-hover:translate-x-1" />
               </a>
             </div>
 
             {/* NDA note */}
             <div className="rounded-2xl p-5 flex gap-3 bg-slate-50 border border-slate-200">
-              <ShieldCheck className="w-5 h-5 flex-shrink-0 mt-0.5 text-[#09DFF3]" />
+              <ShieldCheck className="w-5 h-5 flex-shrink-0 mt-0.5 text-[#FF7625]" />
               <p className="text-xs text-slate-500 font-inter leading-relaxed">
-                <span className="text-[#00263A] font-bold">NDAs & Secure Scoping:</span> We sign standard NDAs before receiving any proprietary specs, wireframes, or database assets. Request our template via email.
+                <span className="text-[#3A3A3A] font-bold">NDAs & Secure Scoping:</span> We sign standard NDAs before receiving any proprietary specs, wireframes, or database assets. Request our template via email.
               </p>
             </div>
 
@@ -266,7 +266,7 @@ export default function Contact() {
             <div className="rounded-2xl p-5 flex gap-3 bg-emerald-50 border border-emerald-100">
               <Clock className="w-5 h-5 flex-shrink-0 mt-0.5 text-emerald-500" />
               <p className="text-xs text-slate-500 font-inter leading-relaxed">
-                <span className="text-[#00263A] font-bold">24-Hour Response Guarantee:</span> All inquiries receive a personal reply from a senior engineer or solutions architect within one business day.
+                <span className="text-[#3A3A3A] font-bold">24-Hour Response Guarantee:</span> All inquiries receive a personal reply from a senior engineer or solutions architect within one business day.
               </p>
             </div>
           </div>
@@ -277,10 +277,10 @@ export default function Contact() {
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
             <div className="space-y-3">
               <span className="inline-flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-widest px-3 py-1 rounded-full"
-                style={{ color: accent, background: "rgba(9,223,243,0.1)", border: "1px solid rgba(9,223,243,0.2)" }}>
-                <Sparkles className="w-3 h-3" /> Interactive Estimator
+                style={{ color: accent, background: "rgba(255,118,37,0.1)", border: "1px solid rgba(255,118,37,0.2)" }}>
+                <Sparkles className="w-3 h-3 text-[#FF7625]" /> Interactive Estimator
               </span>
-              <h2 className="text-2xl md:text-3xl font-extrabold font-poppins text-[#00263A]">Scoping & Resource Planner</h2>
+              <h2 className="text-2xl md:text-3xl font-extrabold font-poppins text-[#3A3A3A]">Scoping & Resource Planner</h2>
               <p className="text-sm text-slate-500 font-inter max-w-lg">
                 Select your requirements below to instantly estimate typical development timelines and team allocations.
               </p>
@@ -298,7 +298,7 @@ export default function Contact() {
                       className="inline-flex items-center gap-1.5 text-xs font-bold px-4 py-2 rounded-full border transition-all duration-300"
                       style={{
                         background: calcType === t.name ? accent : "#f1f5f9",
-                        color: calcType === t.name ? "#001824" : "#64748b",
+                        color: calcType === t.name ? "#FFFFFF" : "#64748b",
                         borderColor: calcType === t.name ? accent : "#e2e8f0",
                         boxShadow: calcType === t.name ? `0 0 16px ${accent}40` : "none",
                       }}
@@ -316,9 +316,9 @@ export default function Contact() {
                     <button key={b.range} onClick={() => setCalcBudget(b.range)}
                       className="text-xs font-bold px-4 py-2 rounded-full border transition-all duration-300"
                       style={{
-                        background: calcBudget === b.range ? "rgba(139,92,246,0.15)" : "#f1f5f9",
-                        color: calcBudget === b.range ? "#7C3AED" : "#64748b",
-                        borderColor: calcBudget === b.range ? "rgba(139,92,246,0.4)" : "#e2e8f0",
+                        background: calcBudget === b.range ? "rgba(255,118,37,0.15)" : "#f1f5f9",
+                        color: calcBudget === b.range ? "#FF7625" : "#64748b",
+                        borderColor: calcBudget === b.range ? "rgba(255,118,37,0.4)" : "#e2e8f0",
                       }}
                     >
                       {b.range}
@@ -332,8 +332,8 @@ export default function Contact() {
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
               {[
                 { icon: <Calendar className="w-5 h-5" />, label: "Timeline", value: est.timeline, color: accent },
-                { icon: <UserCheck className="w-5 h-5" />, label: "Team Allocation", value: est.team, color: "#44BEFF", small: true },
-                { icon: <CheckSquare className="w-5 h-5" />, label: "Dev Sprints", value: `${est.sprints} sprints`, color: "#8B5CF6" },
+                { icon: <UserCheck className="w-5 h-5" />, label: "Team Allocation", value: est.team, color: "#FF9A5C", small: true },
+                { icon: <CheckSquare className="w-5 h-5" />, label: "Dev Sprints", value: `${est.sprints} sprints`, color: "#FF7625" },
               ].map((stat) => (
                 <div key={stat.label} className="p-5 rounded-2xl space-y-3 transition-all duration-300"
                   style={{ background: "#f8fafc", border: `1px solid ${stat.color}20` }}>
@@ -354,7 +354,7 @@ export default function Contact() {
           {/* Office List */}
           <div className="lg:col-span-5 space-y-5">
             <div className="space-y-2">
-              <h2 className="text-2xl md:text-3xl font-extrabold font-poppins text-[#00263A]">Regional Headquarters</h2>
+              <h2 className="text-2xl md:text-3xl font-extrabold font-poppins text-[#3A3A3A]">Regional Headquarters</h2>
               <p className="text-sm text-slate-500 font-inter">Click a hub to highlight it on the map.</p>
             </div>
             {offices.map((o) => {
@@ -363,19 +363,19 @@ export default function Contact() {
                 <button key={o.city} onClick={() => setSelectedOffice(o.city)}
                   className="w-full text-left p-6 rounded-2xl border transition-all duration-300 group"
                   style={{
-                    background: isActive ? "rgba(9,223,243,0.08)" : "#f8fafc",
-                    borderColor: isActive ? "#09DFF3" : "#e2e8f0",
-                    boxShadow: isActive ? "0 4px 20px rgba(9,223,243,0.18)" : "none",
+                    background: isActive ? "rgba(255,118,37,0.08)" : "#f8fafc",
+                    borderColor: isActive ? "#FF7625" : "#e2e8f0",
+                    boxShadow: isActive ? "0 4px 20px rgba(255,118,37,0.18)" : "none",
                   }}>
                   <div className="flex items-center justify-between mb-3">
                     <div className="flex items-center gap-3">
                       <span className="text-2xl">{o.flag}</span>
-                      <span className="text-base font-extrabold font-poppins" style={{ color: isActive ? "#00263A" : "#334155" }}>
+                      <span className="text-base font-extrabold font-poppins" style={{ color: isActive ? "#3A3A3A" : "#334155" }}>
                         {o.city}
                       </span>
                     </div>
                     <div className={`w-3 h-3 rounded-full transition-all ${isActive ? "animate-pulse" : ""}`}
-                      style={{ background: isActive ? "#09DFF3" : "#cbd5e1" }} />
+                      style={{ background: isActive ? "#FF7625" : "#cbd5e1" }} />
                   </div>
                   <div className="space-y-2 text-sm font-inter text-slate-500">
                     <div className="flex items-start gap-2.5">
@@ -392,14 +392,14 @@ export default function Contact() {
 
           {/* Constellation Map */}
           <div className="lg:col-span-7 rounded-3xl overflow-hidden relative shadow-2xl"
-            style={{ height: "460px", background: "#001824", border: "1px solid rgba(9,223,243,0.3)" }}>
+            style={{ height: "460px", background: "#3A3A3A", border: "1px solid rgba(255,118,37,0.3)" }}>
 
             {/* Grid overlay */}
             <svg className="absolute inset-0 w-full h-full opacity-30" viewBox="0 0 100 100" preserveAspectRatio="none">
               {[20, 40, 60, 80].map((v) => (
                 <React.Fragment key={v}>
-                  <line x1="0" y1={v} x2="100" y2={v} stroke="rgba(9,223,243,0.25)" strokeWidth="0.3" />
-                  <line x1={v} y1="0" x2={v} y2="100" stroke="rgba(9,223,243,0.25)" strokeWidth="0.3" />
+                  <line x1="0" y1={v} x2="100" y2={v} stroke="rgba(255,118,37,0.25)" strokeWidth="0.3" />
+                  <line x1={v} y1="0" x2={v} y2="100" stroke="rgba(255,118,37,0.25)" strokeWidth="0.3" />
                 </React.Fragment>
               ))}
             </svg>
@@ -408,18 +408,18 @@ export default function Contact() {
             <svg className="absolute inset-0 w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
               <defs>
                 <linearGradient id="arc-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-                  <stop offset="0%" stopColor="rgba(9,223,243,0.1)" />
-                  <stop offset="50%" stopColor="rgba(9,223,243,0.9)" />
-                  <stop offset="100%" stopColor="rgba(9,223,243,0.1)" />
+                  <stop offset="0%" stopColor="rgba(255,118,37,0.1)" />
+                  <stop offset="50%" stopColor="rgba(255,118,37,0.9)" />
+                  <stop offset="100%" stopColor="rgba(255,118,37,0.1)" />
                 </linearGradient>
               </defs>
               {/* Background nodes */}
               {[[8,30],[10,42],[32,72],[58,75],[72,50],[80,58],[88,32],[92,78]].map(([cx,cy],i) => (
-                <circle key={i} cx={cx} cy={cy} r="0.8" fill="rgba(9,223,243,0.4)" />
+                <circle key={i} cx={cx} cy={cy} r="0.8" fill="rgba(255,118,37,0.4)" />
               ))}
               {/* Static arcs NY→London→Munich */}
-              <path d="M 20,42 Q 37,26 54,30" stroke="rgba(9,223,243,0.3)" strokeWidth="1.5" fill="none" />
-              <path d="M 54,30 Q 55.5,31 57,32" stroke="rgba(9,223,243,0.3)" strokeWidth="1.5" fill="none" />
+              <path d="M 20,42 Q 37,26 54,30" stroke="rgba(255,118,37,0.3)" strokeWidth="1.5" fill="none" />
+              <path d="M 54,30 Q 55.5,31 57,32" stroke="rgba(255,118,37,0.3)" strokeWidth="1.5" fill="none" />
               {/* Animated flow arcs */}
               <path d="M 20,42 Q 37,26 54,30" stroke="url(#arc-grad)" strokeWidth="2" fill="none"
                 strokeDasharray="10 30" style={{ animation: "dash-move 3s linear infinite" }} />
@@ -437,15 +437,15 @@ export default function Contact() {
                     style={{ left: o.left, top: o.top }}>
                     {/* Ping ring */}
                     {isActive && (
-                      <span className="absolute w-6 h-6 rounded-full animate-ping" style={{ background: "rgba(9,223,243,0.5)" }} />
+                      <span className="absolute w-6 h-6 rounded-full animate-ping" style={{ background: "rgba(255,118,37,0.5)" }} />
                     )}
                     <span className="relative w-4 h-4 rounded-full border-2 border-white transition-all duration-300 shadow-md"
-                      style={{ background: isActive ? "#09DFF3" : "rgba(255,255,255,0.4)", transform: isActive ? "scale(1.3)" : "scale(1)" }} />
+                      style={{ background: isActive ? "#FF7625" : "rgba(255,255,255,0.4)", transform: isActive ? "scale(1.3)" : "scale(1)" }} />
                     <span className="text-[10px] font-bold font-poppins px-2.5 py-1 rounded-md shadow-lg whitespace-nowrap transition-all"
                       style={{
-                        background: isActive ? "#09DFF3" : "#00263A",
-                        color: isActive ? "#001824" : "#ffffff",
-                        border: `1px solid ${isActive ? "#09DFF3" : "rgba(9,223,243,0.3)"}`,
+                        background: isActive ? "#FF7625" : "#1A1A1A",
+                        color: isActive ? "#FFFFFF" : "#ffffff",
+                        border: `1px solid ${isActive ? "#FF7625" : "rgba(255,118,37,0.3)"}`,
                       }}>
                       {o.city}
                     </span>
@@ -456,9 +456,9 @@ export default function Contact() {
 
             {/* Active office info overlay */}
             <div className="absolute bottom-4 left-4 right-4 rounded-2xl p-4 flex items-center justify-between transition-all duration-500 shadow-xl"
-              style={{ background: "rgba(0,38,58,0.95)", border: "1px solid rgba(9,223,243,0.3)", backdropFilter: "blur(12px)" }}>
+              style={{ background: "rgba(26,26,26,0.95)", border: "1px solid rgba(255,118,37,0.3)", backdropFilter: "blur(12px)" }}>
               <div className="space-y-0.5">
-                <p className="text-[10px] font-mono uppercase tracking-widest text-[#09DFF3]">ACTIVE HUB</p>
+                <p className="text-[10px] font-mono uppercase tracking-widest text-[#FF7625]">ACTIVE HUB</p>
                 <p className="text-sm font-bold text-white font-poppins">{office.city} · {office.coords}</p>
                 <p className="text-xs text-slate-300 font-inter">{office.phone}</p>
               </div>
@@ -472,8 +472,8 @@ export default function Contact() {
             </div>
 
             {/* Corner labels */}
-            <div className="absolute top-4 left-4 text-[10px] font-mono font-bold text-[#09DFF3]/80">GRID: SOFTVYANK GLOBAL ROUTING</div>
-            <div className="absolute top-4 right-4 text-[10px] font-mono font-bold text-[#09DFF3]/80">STATUS: ACTIVE</div>
+            <div className="absolute top-4 left-4 text-[10px] font-mono font-bold text-[#FF7625]/80">GRID: SOFTVYANK GLOBAL ROUTING</div>
+            <div className="absolute top-4 right-4 text-[10px] font-mono font-bold text-[#FF7625]/80">STATUS: ACTIVE</div>
           </div>
         </section>
       </div>

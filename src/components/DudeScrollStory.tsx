@@ -52,18 +52,18 @@ export default function DudeScrollStory() {
       id: "section-1",
       tag: "ORIGIN & VISION",
       title: "Dude & Scroll: Our Engineering Walk",
-      bg: "linear-gradient(135deg, #00263A 0%, #001824 100%)",
-      accent: "#09DFF3",
+      bg: "linear-gradient(135deg, #3A3A3A 0%, #1A1A1A 100%)",
+      accent: "#FF7625",
       content: (
         <div className="space-y-6 max-w-2xl mx-auto text-center text-white">
-          <p className="text-base md:text-xl font-inter leading-relaxed text-cyan-100">
+          <p className="text-base md:text-xl font-inter leading-relaxed text-orange-100">
             Softvyank was founded in 2016 by a squad of systems architects who noticed enterprise tools were powerful but bloated, slow, and hard to navigate.
           </p>
           <div className="pt-4 flex flex-col items-center gap-2">
-            <span className="text-xs font-mono uppercase tracking-widest text-[#09DFF3]">
+            <span className="text-xs font-mono uppercase tracking-widest text-[#FF7625]">
               Scroll down to walk through our 10-Year Story
             </span>
-            <span className="text-3xl text-[#09DFF3] animate-bounce">↓</span>
+            <span className="text-3xl text-[#FF7625] animate-bounce">↓</span>
           </div>
         </div>
       ),
@@ -72,8 +72,8 @@ export default function DudeScrollStory() {
       id: "section-2",
       tag: "OUR ARCHITECTURE",
       title: "What's our Core Philosophy?",
-      bg: "linear-gradient(135deg, #003554 0%, #001824 100%)",
-      accent: "#44BEFF",
+      bg: "linear-gradient(135deg, #003554 0%, #1A1A1A 100%)",
+      accent: "#FF9A5C",
       content: (
         <div className="space-y-6 max-w-2xl mx-auto text-center text-white">
           <p className="text-base md:text-xl font-inter leading-relaxed text-slate-200">
@@ -81,7 +81,7 @@ export default function DudeScrollStory() {
           </p>
           <div className="grid grid-cols-2 gap-4 pt-2 text-left">
             <div className="p-4 rounded-2xl bg-white/10 border border-white/15 backdrop-blur-md">
-              <span className="text-xs font-mono text-[#09DFF3] font-bold block">100% Type-Safe</span>
+              <span className="text-xs font-mono text-[#FF7625] font-bold block">100% Type-Safe</span>
               <span className="text-xs text-slate-300">Strict TypeScript & ESLint validation</span>
             </div>
             <div className="p-4 rounded-2xl bg-white/10 border border-white/15 backdrop-blur-md">
@@ -96,14 +96,14 @@ export default function DudeScrollStory() {
       id: "section-3",
       tag: "RADICAL TRANSPARENCY",
       title: "So How Do We Work With Clients?",
-      bg: "linear-gradient(135deg, #001824 0%, #00263A 100%)",
+      bg: "linear-gradient(135deg, #1A1A1A 0%, #3A3A3A 100%)",
       accent: "#8B5CF6",
       content: (
         <div className="space-y-6 max-w-2xl mx-auto text-center text-white">
           <p className="text-base md:text-xl font-inter leading-relaxed text-slate-200">
             We work in joint communication channels, provide weekly design reviews, and give clients direct access to GitHub code bases from sprint one. No gatekeeping.
           </p>
-          <div className="p-4 rounded-2xl bg-white/10 border border-white/15 backdrop-blur-md text-xs font-mono text-cyan-200">
+          <div className="p-4 rounded-2xl bg-white/10 border border-white/15 backdrop-blur-md text-xs font-mono text-orange-200">
             git push origin main --tags=verified-sprint-release
           </div>
         </div>
@@ -113,7 +113,7 @@ export default function DudeScrollStory() {
       id: "section-4",
       tag: "GLOBAL IMPACT",
       title: "Ready to Build Next-Gen Tech?",
-      bg: "linear-gradient(135deg, #00263A 0%, #001824 100%)",
+      bg: "linear-gradient(135deg, #3A3A3A 0%, #1A1A1A 100%)",
       accent: "#10B981",
       content: (
         <div className="space-y-6 max-w-2xl mx-auto text-center text-white">
@@ -171,8 +171,8 @@ export default function DudeScrollStory() {
         <div className="fixed bottom-6 left-6 md:left-12 z-50 pointer-events-none flex flex-col items-center">
           
           {/* Speech Bubble Progress Pill */}
-          <div className="mb-2 px-3 py-1 rounded-full bg-[#00263A] border border-[#09DFF3]/50 text-[10px] font-mono font-bold text-[#09DFF3] shadow-lg flex items-center gap-1.5 animate-pulse">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#09DFF3]" />
+          <div className="mb-2 px-3 py-1 rounded-full bg-[#3A3A3A] border border-[#FF7625]/50 text-[10px] font-mono font-bold text-[#FF7625] shadow-lg flex items-center gap-1.5 animate-pulse">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#FF7625]" />
             <span>Walking... Step {Math.round(scrollProgress * 100)}%</span>
           </div>
 
@@ -180,7 +180,7 @@ export default function DudeScrollStory() {
           <svg viewBox="0 -10 315 350" className="w-32 h-36 md:w-44 md:h-48 drop-shadow-2xl">
             <g
               className="dude"
-              stroke="#09DFF3"
+              stroke="#FF7625"
               strokeWidth="8"
               strokeLinecap="round"
               strokeLinejoin="round"
@@ -277,12 +277,12 @@ export default function DudeScrollStory() {
         </div>
 
         {/* Bottom Section Progress Navigation Dots */}
-        <div className="fixed bottom-6 right-6 md:right-12 z-50 flex items-center space-x-2 bg-[#00263A]/80 backdrop-blur-md px-4 py-2 rounded-full border border-white/10 shadow-lg">
+        <div className="fixed bottom-6 right-6 md:right-12 z-50 flex items-center space-x-2 bg-[#3A3A3A]/80 backdrop-blur-md px-4 py-2 rounded-full border border-white/10 shadow-lg">
           {sections.map((sec, idx) => (
             <div
               key={sec.id}
               className={`h-2.5 rounded-full transition-all duration-300 ${
-                idx === activeSection ? "w-7 bg-[#09DFF3]" : "w-2.5 bg-slate-500"
+                idx === activeSection ? "w-7 bg-[#FF7625]" : "w-2.5 bg-slate-500"
               }`}
             />
           ))}

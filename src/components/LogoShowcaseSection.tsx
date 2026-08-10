@@ -71,7 +71,7 @@ export default function LogoShowcaseSection() {
               {/* Codepen style Run button */}
               <button
                 onClick={handleRunAnimation}
-                className="Run inline-flex items-center justify-center px-6 py-2.5 text-xs font-bold tracking-widest text-[#36a7d8] uppercase border-2 border-[#36a7d8] rounded-md transition-all duration-300 hover:bg-[#36a7d8] hover:text-white group/btn shadow-sm"
+                className="Run inline-flex items-center justify-center px-6 py-2.5 text-xs font-bold tracking-widest text-[#FF7625] uppercase border-2 border-[#FF7625] rounded-md transition-all duration-300 hover:bg-[#FF7625] hover:text-white group/btn shadow-sm"
                 id="Run"
               >
                 <RefreshCw className="w-3.5 h-3.5 mr-2 transition-transform group-hover/btn:rotate-180" />
@@ -81,10 +81,10 @@ export default function LogoShowcaseSection() {
           </div>
 
           {/* Card 2: Mono Variant (DarkBG Canvas) */}
-          <div className="DarkBG rounded-3xl p-8 lg:p-10 border border-cyan-400/30 shadow-2xl flex flex-col justify-between items-center text-center relative overflow-hidden group transition-all duration-300" style={{ backgroundColor: '#00263a' }}>
+          <div className="DarkBG rounded-3xl p-8 lg:p-10 border border-cyan-400/30 shadow-2xl flex flex-col justify-between items-center text-center relative overflow-hidden group transition-all duration-300" style={{ backgroundColor: '#3A3A3A' }}>
             <div className="w-full flex items-center justify-between mb-8 pb-4 border-b border-cyan-900/50">
               <span className="text-xs font-bold tracking-widest text-cyan-400 uppercase">
-                Dark BG (#00263A)
+                Dark BG (#3A3A3A)
               </span>
               <span className="px-3 py-1 bg-cyan-500/20 text-cyan-300 rounded-full text-xs font-semibold">
                 Monochrome White
@@ -155,7 +155,7 @@ export default function LogoShowcaseSection() {
                 5s Opening Curtain
               </h3>
               <p className="text-xs text-muted-text font-inter leading-relaxed">
-                Full-screen dark navy intro screen (`#00263a`) that smoothly unlocks the homepage upon completion.
+                Full-screen dark navy intro screen (`#3A3A3A`) that smoothly unlocks the homepage upon completion.
               </p>
             </div>
           </div>

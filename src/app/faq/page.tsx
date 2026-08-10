@@ -77,8 +77,8 @@ const faqs = [
   },
 ];
 
-const accent = "#09DFF3";
-const navyDark = "#00263A";
+const accent = "#FF7625";
+const navyDark = "#3A3A3A";
 
 export default function FAQ() {
   const [searchQuery, setSearchQuery] = useState("");
@@ -120,7 +120,7 @@ export default function FAQ() {
         <section className="text-center space-y-6 max-w-3xl mx-auto px-4 sm:px-6">
           <span
             className="inline-flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-[0.25em] px-4 py-1.5 rounded-full animate-hero-badge"
-            style={{ color: navyDark, background: "rgba(9,223,243,0.1)", border: "1px solid rgba(9,223,243,0.3)" }}
+            style={{ color: navyDark, background: "rgba(255, 118, 37,0.1)", border: "1px solid rgba(255, 118, 37,0.3)" }}
           >
             <HelpCircle className="w-3.5 h-3.5" />
             FAQ Center
@@ -142,16 +142,16 @@ export default function FAQ() {
           <div className="relative group">
             <div
               className="absolute inset-0 rounded-2xl blur-md transition-opacity duration-300 opacity-0 group-focus-within:opacity-100"
-              style={{ background: "radial-gradient(ellipse, rgba(9,223,243,0.2) 0%, transparent 70%)" }}
+              style={{ background: "radial-gradient(ellipse, rgba(255,118,37,0.2) 0%, transparent 70%)" }}
             />
             <div
               className="relative flex items-center gap-3 px-5 py-4 rounded-2xl border transition-all duration-300"
               style={{
                 background: "#f8fafc",
-                borderColor: "rgba(0,38,58,0.1)",
+                borderColor: "rgba(58,58,58,0.1)",
               }}
             >
-              <Search className="w-5 h-5 text-slate-400 flex-shrink-0 group-focus-within:text-[#09DFF3] transition-colors duration-300" />
+              <Search className="w-5 h-5 text-slate-400 flex-shrink-0 group-focus-within:text-[#FF7625] transition-colors duration-300" />
               <input
                 type="text"
                 value={searchQuery}
@@ -182,7 +182,7 @@ export default function FAQ() {
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs font-bold font-mono uppercase tracking-widest transition-all duration-300"
                 style={{
                   background: isActive ? accent : "#f1f5f9",
-                  color: isActive ? "#001824" : "#64748b",
+                  color: isActive ? "#FFFFFF" : "#64748b",
                   border: `1px solid ${isActive ? accent : "#e2e8f0"}`,
                 }}
               >
@@ -190,7 +190,7 @@ export default function FAQ() {
                 {cat}
                 <span
                   className="text-[10px] rounded-full px-1.5 py-0.5"
-                  style={{ background: isActive ? "rgba(0,38,58,0.1)" : "#e2e8f0" }}
+                  style={{ background: isActive ? "rgba(255,255,255,0.2)" : "#e2e8f0" }}
                 >
                   {cat === "All" ? faqs.length : faqs.filter((f) => f.category === cat).length}
                 </span>
@@ -204,7 +204,7 @@ export default function FAQ() {
           {filtered.length > 0 ? (
             <div
               className="rounded-3xl overflow-hidden"
-              style={{ background: "#f8fafc", border: "1px solid rgba(0,38,58,0.08)", boxShadow: "0 4px 40px rgba(0,38,58,0.06)" }}
+              style={{ background: "#f8fafc", border: "1px solid rgba(58,58,58,0.08)", boxShadow: "0 4px 40px rgba(58,58,58,0.06)" }}
             >
               {filtered.map((faq, i) => (
                 <div
@@ -243,18 +243,18 @@ export default function FAQ() {
         {/* ── Still have questions CTA ──────────────────────────── */}
         <section
           className="rounded-3xl p-8 md:p-12 text-center space-y-6 relative overflow-hidden"
-          style={{ background: "linear-gradient(135deg, #00263A 0%, #001824 100%)", border: "1px solid rgba(9,223,243,0.2)" }}
+          style={{ background: "linear-gradient(135deg, #3A3A3A 0%, #1A1A1A 100%)", border: "1px solid rgba(255,118,37,0.3)" }}
         >
           {/* Ambient glow */}
           <div className="absolute inset-0 pointer-events-none" style={{
-            background: "radial-gradient(ellipse 60% 60% at 50% 100%, rgba(9,223,243,0.12) 0%, transparent 70%)"
+            background: "radial-gradient(ellipse 60% 60% at 50% 100%, rgba(255,118,37,0.15) 0%, transparent 70%)"
           }} />
 
           <div className="relative space-y-4">
             <h2 className="text-2xl md:text-3xl font-extrabold font-poppins" style={{ color: "#ffffff", textShadow: "0 2px 16px rgba(0,0,0,0.5)" }}>
               Still have questions?
             </h2>
-            <p className="text-sm font-inter max-w-md mx-auto leading-relaxed" style={{ color: "#b2e8f0" }}>
+            <p className="text-sm font-inter max-w-md mx-auto leading-relaxed text-orange-100">
               Our senior engineers answer directly — no support tickets, no chatbots.
             </p>
           </div>
@@ -264,9 +264,9 @@ export default function FAQ() {
               href="mailto:build@softvyank.com"
               className="inline-flex items-center gap-2.5 text-sm font-bold font-poppins px-7 py-3.5 rounded-full transition-all duration-300 group"
               style={{
-                background: "linear-gradient(135deg, #09DFF3, #44BEFF)",
-                color: "#001824",
-                boxShadow: "0 0 28px rgba(9,223,243,0.4)",
+                background: "linear-gradient(135deg, #FF7625, #FF9A5C)",
+                color: "#FFFFFF",
+                boxShadow: "0 0 28px rgba(255,118,37,0.4)",
               }}
             >
               <Mail className="w-4 h-4" />

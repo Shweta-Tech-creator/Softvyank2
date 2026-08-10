@@ -45,7 +45,7 @@ export default function CircularServicesOrbit() {
       description: "Custom enterprise portals, high-performance web apps, and headless e-commerce ecosystems engineered for extreme scale.",
       icon: Globe,
       href: "/services#web-development",
-      color: "#09DFF3",
+      color: "#FF7625",
       badge: "Sub-Second Latency",
     },
     {
@@ -54,7 +54,7 @@ export default function CircularServicesOrbit() {
       description: "Native iOS and Android apps built with React Native and Flutter, focusing on offline capabilities and 120Hz micro-interactions.",
       icon: Smartphone,
       href: "/services#mobile-development",
-      color: "#44BEFF",
+      color: "#FF9A5C",
       badge: "Cross-Platform Parity",
     },
     {
@@ -133,18 +133,18 @@ export default function CircularServicesOrbit() {
           <span
             className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full shadow-sm"
             style={{
-              color: "#00263A",
-              background: "rgba(9, 223, 243, 0.12)",
-              border: "1px solid rgba(9, 223, 243, 0.28)",
+              color: "#3A3A3A",
+              background: "rgba(255, 118, 37, 0.12)",
+              border: "1px solid rgba(255, 118, 37, 0.28)",
             }}
           >
-            <Layers className="w-3.5 h-3.5 text-[#09DFF3] animate-spin" style={{ animationDuration: "8s" }} />
+            <Layers className="w-3.5 h-3.5 text-[#FF7625] animate-spin" style={{ animationDuration: "8s" }} />
             3D Rotating Orbit Architecture
           </span>
-          <h2 className="text-3xl md:text-5xl font-extrabold font-poppins text-[#00263A] leading-tight">
+          <h2 className="text-3xl md:text-5xl font-extrabold font-poppins text-[#3A3A3A] leading-tight">
             Tailored Engineering &amp; Design Solutions
           </h2>
-          <p className="text-sm md:text-base text-[#466D81] font-inter">
+          <p className="text-sm md:text-base text-[#6B6B6B] font-inter">
             Hover or click any card in the rotating circular orbit to inspect operational specs.
           </p>
         </div>
@@ -153,21 +153,21 @@ export default function CircularServicesOrbit() {
         <div className="flex items-center space-x-3 flex-shrink-0">
           <button
             onClick={() => setIsPaused(!isPaused)}
-            className="p-3 rounded-2xl bg-white border border-slate-200 text-[#00263A] hover:bg-[#00263A] hover:text-white shadow-soft transition-all duration-300"
+            className="p-3 rounded-2xl bg-white border border-slate-200 text-[#3A3A3A] hover:bg-[#3A3A3A] hover:text-white shadow-soft transition-all duration-300"
             title={isPaused ? "Play Rotation" : "Pause Rotation"}
           >
             {isPaused ? <Play className="w-4 h-4" /> : <Pause className="w-4 h-4" />}
           </button>
           <button
             onClick={handlePrev}
-            className="p-3 rounded-2xl bg-white border border-slate-200 text-[#00263A] hover:bg-[#09DFF3] hover:border-[#09DFF3] shadow-soft transition-all duration-300"
+            className="p-3 rounded-2xl bg-white border border-slate-200 text-[#3A3A3A] hover:bg-[#FF7625] hover:border-[#FF7625] shadow-soft transition-all duration-300"
             aria-label="Previous service"
           >
             <ChevronLeft className="w-5 h-5" />
           </button>
           <button
             onClick={handleNext}
-            className="p-3 rounded-2xl bg-white border border-slate-200 text-[#00263A] hover:bg-[#09DFF3] hover:border-[#09DFF3] shadow-soft transition-all duration-300"
+            className="p-3 rounded-2xl bg-white border border-slate-200 text-[#3A3A3A] hover:bg-[#FF7625] hover:border-[#FF7625] shadow-soft transition-all duration-300"
             aria-label="Next service"
           >
             <ChevronRight className="w-5 h-5" />
@@ -182,13 +182,13 @@ export default function CircularServicesOrbit() {
         onMouseLeave={() => setIsPaused(false)}
       >
         {/* Glowing Central Softvyank Core Orb */}
-        <div className="absolute w-40 h-40 rounded-full bg-[#00263A] border-2 border-[#09DFF3]/50 shadow-2xl flex flex-col items-center justify-center text-center p-4 z-10">
-          <div className="absolute inset-0 rounded-full bg-[#09DFF3]/15 blur-xl animate-pulse" />
-          <Sparkles className="w-8 h-8 text-[#09DFF3] mb-1 animate-spin" style={{ animationDuration: "12s" }} />
+        <div className="absolute w-40 h-40 rounded-full bg-[#3A3A3A] border-2 border-[#FF7625]/50 shadow-2xl flex flex-col items-center justify-center text-center p-4 z-10">
+          <div className="absolute inset-0 rounded-full bg-[#FF7625]/15 blur-xl animate-pulse" />
+          <Sparkles className="w-8 h-8 text-[#FF7625] mb-1 animate-spin" style={{ animationDuration: "12s" }} />
           <span className="text-xs font-bold font-poppins text-white uppercase tracking-wider">
             Softvyank
           </span>
-          <span className="text-[10px] font-mono text-cyan-300">
+          <span className="text-[10px] font-mono text-orange-300">
             6 Core Systems
           </span>
         </div>
@@ -205,7 +205,7 @@ export default function CircularServicesOrbit() {
             rx="400"
             ry="180"
             fill="none"
-            stroke="rgba(9, 223, 243, 0.25)"
+            stroke="rgba(255, 118, 37, 0.25)"
             strokeWidth="2"
             strokeDasharray="8 8"
             className="animate-dash"
@@ -216,7 +216,7 @@ export default function CircularServicesOrbit() {
             rx="240"
             ry="110"
             fill="none"
-            stroke="rgba(88, 137, 162, 0.15)"
+            stroke="rgba(139, 139, 139, 0.15)"
             strokeWidth="1.5"
           />
         </svg>
@@ -260,7 +260,7 @@ export default function CircularServicesOrbit() {
                   }`}
                   style={{
                     background: isFrontCard ? "rgba(255, 255, 255, 0.96)" : "rgba(255, 255, 255, 0.85)",
-                    borderColor: isFrontCard ? service.color : "rgba(88, 137, 162, 0.2)",
+                    borderColor: isFrontCard ? service.color : "rgba(139, 139, 139, 0.2)",
                     backdropFilter: "blur(16px)",
                   }}
                 >
@@ -299,11 +299,11 @@ export default function CircularServicesOrbit() {
 
                     <h3
                       className="text-xl font-extrabold font-poppins mb-2 transition-colors group-hover:text-black"
-                      style={{ color: "#00263A" }}
+                      style={{ color: "#3A3A3A" }}
                     >
                       {service.title}
                     </h3>
-                    <p className="text-xs leading-relaxed font-inter text-[#466D81] line-clamp-3">
+                    <p className="text-xs leading-relaxed font-inter text-[#6B6B6B] line-clamp-3">
                       {service.description}
                     </p>
                   </div>
@@ -311,13 +311,13 @@ export default function CircularServicesOrbit() {
                   <Link
                     href={service.href}
                     className="pt-4 border-t border-gray-100 flex items-center justify-between text-xs font-bold transition-colors"
-                    style={{ color: "#00263A" }}
+                    style={{ color: "#3A3A3A" }}
                   >
-                    <span className="group-hover:text-[#09DFF3] transition-colors">
+                    <span className="group-hover:text-[#FF7625] transition-colors">
                       Explore Solution
                     </span>
                     <div
-                      className="w-7 h-7 rounded-full flex items-center justify-center transition-all duration-300 group-hover:bg-[#00263A] group-hover:text-white"
+                      className="w-7 h-7 rounded-full flex items-center justify-center transition-all duration-300 group-hover:bg-[#3A3A3A] group-hover:text-white"
                       style={{ background: `${service.color}18` }}
                     >
                       <ArrowRight className="w-3.5 h-3.5" />
@@ -338,7 +338,7 @@ export default function CircularServicesOrbit() {
               key={svc.id}
               onClick={() => rotateToService(idx)}
               className={`h-2.5 rounded-full transition-all duration-300 ${
-                isActive ? "w-8 bg-[#09DFF3]" : "w-2.5 bg-slate-300 hover:bg-slate-400"
+                isActive ? "w-8 bg-[#FF7625]" : "w-2.5 bg-slate-300 hover:bg-slate-400"
               }`}
               title={svc.title}
               aria-label={`Go to ${svc.title}`}

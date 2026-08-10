@@ -30,7 +30,7 @@ export default function Timeline() {
       description: "We audit your legacy systems, document business logic, map technical API requirements, and define concrete scopes.",
       Icon: Search,
       tag: "Week 1 - 2",
-      color: "#09DFF3",
+      color: "#FF7625",
       deliverable: "Technical Scoping & Architecture Blueprint",
       metrics: [
         { label: "System Audit", val: "100% Completed" },
@@ -51,7 +51,7 @@ const systemAudit = {
       description: "We craft high-fidelity Figma prototypes, component design tokens, pixel-perfect responsive layouts, and style guides.",
       Icon: Compass,
       tag: "Week 3 - 5",
-      color: "#44BEFF",
+      color: "#FF9A5C",
       deliverable: "Interactive Figma Design System & Prototypes",
       metrics: [
         { label: "Figma Tokens", val: "120+ Components" },
@@ -60,9 +60,9 @@ const systemAudit = {
       ],
       codeSnippet: `// Phase 02: Design System Tokens
 export const themeTokens = {
-  primaryCyan: "#09DFF3",
-  navyBase: "#00263A",
-  steelGray: "#466D81",
+  primaryCyan: "#FF7625",
+  navyBase: "#3A3A3A",
+  steelGray: "#6B6B6B",
   glassBlur: "blur(16px)",
   radius: "1.5rem",
 };`,
@@ -129,7 +129,7 @@ export const productionRelease = {
       <div className="hidden lg:block absolute top-[85px] left-[8%] right-[8%] h-[3px] bg-slate-200/80 -z-10 rounded-full overflow-hidden">
         {/* Animated Fill Line */}
         <div
-          className="h-full bg-gradient-to-r from-[#09DFF3] via-[#44BEFF] via-[#8B5CF6] to-[#10B981] transition-all duration-700 ease-out"
+          className="h-full bg-gradient-to-r from-[#FF7625] via-[#FF9A5C] via-[#8B5CF6] to-[#10B981] transition-all duration-700 ease-out"
           style={{ width: `${((activeStep + 1) / steps.length) * 100}%` }}
         />
       </div>
@@ -155,7 +155,7 @@ export const productionRelease = {
                   : "hover:-translate-y-1.5 shadow-soft hover:shadow-xl bg-white/80"
               }`}
               style={{
-                border: isActive ? `2.5px solid ${step.color}` : "1.5px solid rgba(88, 137, 162, 0.18)",
+                border: isActive ? `2.5px solid ${step.color}` : "1.5px solid rgba(139, 139, 139, 0.18)",
                 backdropFilter: "blur(16px)",
               }}
             >
@@ -204,16 +204,16 @@ export const productionRelease = {
                 </span>
 
                 {/* Title & Description */}
-                <h3 className="text-xl font-extrabold font-poppins text-[#00263A] mb-2 group-hover:text-black transition-colors">
+                <h3 className="text-xl font-extrabold font-poppins text-[#3A3A3A] mb-2 group-hover:text-black transition-colors">
                   {step.title}
                 </h3>
-                <p className="text-xs leading-relaxed font-inter text-[#466D81]">
+                <p className="text-xs leading-relaxed font-inter text-[#6B6B6B]">
                   {step.description}
                 </p>
               </div>
 
               {/* Card Footer Indicator */}
-              <div className="pt-6 mt-4 border-t border-gray-100 flex items-center justify-between text-xs font-bold text-[#00263A]">
+              <div className="pt-6 mt-4 border-t border-gray-100 flex items-center justify-between text-xs font-bold text-[#3A3A3A]">
                 <span className="flex items-center gap-1.5" style={{ color: step.color }}>
                   {isActive && <span className="w-2 h-2 rounded-full animate-ping" style={{ background: step.color }} />}
                   {isActive ? "Active Inspection" : "Hover to Inspect"}
@@ -229,7 +229,7 @@ export const productionRelease = {
       <div
         className="rounded-3xl p-8 md:p-10 shadow-2xl relative overflow-hidden text-white border transition-all duration-500"
         style={{
-          background: "linear-gradient(135deg, #00263A 0%, #001824 70%, #003554 100%)",
+          background: "linear-gradient(135deg, #3A3A3A 0%, #1A1A1A 70%, #003554 100%)",
           borderColor: `${current.color}40`,
         }}
       >

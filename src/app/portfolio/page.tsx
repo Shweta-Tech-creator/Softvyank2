@@ -26,8 +26,8 @@ const projects = [
     metricValue: "99.99%",
     href: "#",
     icon: <Smartphone className="w-7 h-7" />,
-    accentColor: "#09DFF3",
-    darkCircle: "rgba(0,38,58,0.82)",
+    accentColor: "#FF7625",
+    darkCircle: "rgba(58,58,58,0.82)",
   },
   {
     title: "ApexFlow Logistics Dashboard",
@@ -38,8 +38,8 @@ const projects = [
     metricValue: "90ms",
     href: "#",
     icon: <Globe2 className="w-7 h-7" />,
-    accentColor: "#44BEFF",
-    darkCircle: "rgba(0,28,50,0.82)",
+    accentColor: "#FF7625",
+    darkCircle: "rgba(58,58,58,0.82)",
   },
   {
     title: "Novasphere Design System",
@@ -50,8 +50,8 @@ const projects = [
     metricValue: "+40%",
     href: "#",
     icon: <Palette className="w-7 h-7" />,
-    accentColor: "#8B5CF6",
-    darkCircle: "rgba(20,10,50,0.82)",
+    accentColor: "#FF7625",
+    darkCircle: "rgba(58,58,58,0.82)",
   },
   {
     title: "Zenith Cloud Migration",
@@ -62,8 +62,8 @@ const projects = [
     metricValue: "-30%",
     href: "#",
     icon: <Cloud className="w-7 h-7" />,
-    accentColor: "#10B981",
-    darkCircle: "rgba(0,30,20,0.82)",
+    accentColor: "#FF7625",
+    darkCircle: "rgba(58,58,58,0.82)",
   },
   {
     title: "Vecta AI Fleet Routing",
@@ -74,8 +74,8 @@ const projects = [
     metricValue: "+34%",
     href: "#",
     icon: <Bot className="w-7 h-7" />,
-    accentColor: "#F59E0B",
-    darkCircle: "rgba(30,18,0,0.82)",
+    accentColor: "#FF7625",
+    darkCircle: "rgba(58,58,58,0.82)",
   },
   {
     title: "HealthSphere Clinic Portal",
@@ -86,8 +86,8 @@ const projects = [
     metricValue: "Passed ✓",
     href: "#",
     icon: <Shield className="w-7 h-7" />,
-    accentColor: "#EF4444",
-    darkCircle: "rgba(30,5,5,0.82)",
+    accentColor: "#FF7625",
+    darkCircle: "rgba(58,58,58,0.82)",
   },
 ];
 
@@ -111,8 +111,8 @@ function PortfolioCard({
         background: "#fff",
         border: "1px solid #e8edf2",
         boxShadow: hovered
-          ? `0 24px 60px -10px rgba(0,38,58,0.14), 0 2px 8px rgba(0,38,58,0.06)`
-          : "0 2px 12px rgba(0,38,58,0.05)",
+          ? `0 24px 60px -10px rgba(58, 58, 58,0.14), 0 2px 8px rgba(58, 58, 58,0.06)`
+          : "0 2px 12px rgba(58, 58, 58,0.05)",
         opacity: visible ? 1 : 0,
         transform: visible
           ? "translateY(0) translateX(0)"
@@ -179,7 +179,7 @@ function PortfolioCard({
         </div>
 
         {/* Title */}
-        <h2 className="text-xl font-extrabold font-poppins text-[#00263A] leading-snug mb-3">
+        <h2 className="text-xl font-extrabold font-poppins text-[#3A3A3A] leading-snug mb-3">
           {project.title}
         </h2>
 
@@ -221,7 +221,7 @@ function PortfolioCard({
             </p>
             <p
               className="text-[1.6rem] font-black font-poppins leading-none transition-colors duration-300"
-              style={{ color: hovered ? project.accentColor : "#00263A" }}
+              style={{ color: hovered ? project.accentColor : "#3A3A3A" }}
             >
               {project.metricValue}
             </p>
@@ -231,7 +231,7 @@ function PortfolioCard({
             className="inline-flex items-center gap-2 text-xs font-bold font-poppins px-5 py-2.5 rounded-xl transition-all duration-300 group/btn"
             style={{
               background: hovered ? project.accentColor : "#f1f5f9",
-              color: hovered ? "#001824" : "#334155",
+              color: hovered ? "#1A1A1A" : "#334155",
               boxShadow: hovered ? `0 0 20px ${project.accentColor}45` : "none",
             }}
           >
@@ -275,10 +275,10 @@ export default function Portfolio() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#f8fafc]">
+    <div className="min-h-screen bg-[#FFFFFF]">
       {/* Subtle header wash */}
       <div className="absolute top-0 left-0 right-0 h-[480px] pointer-events-none"
-        style={{ background: "linear-gradient(180deg, rgba(9,223,243,0.05) 0%, transparent 100%)" }} />
+        style={{ background: "linear-gradient(180deg, rgba(255,118,37,0.05) 0%, transparent 100%)" }} />
 
       <div className="relative max-w-7xl mx-auto px-6 lg:px-8 pt-28 pb-24 md:pt-36 space-y-14">
 
@@ -286,13 +286,13 @@ export default function Portfolio() {
         <section className="text-center space-y-5 max-w-3xl mx-auto px-4 sm:px-6">
           <span
             className="inline-flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-[0.25em] px-4 py-1.5 rounded-full animate-hero-badge"
-            style={{ color: "#00263A", background: "rgba(9,223,243,0.1)", border: "1px solid rgba(9,223,243,0.3)" }}
+            style={{ color: "#3A3A3A", background: "rgba(255,118,37,0.1)", border: "1px solid rgba(255,118,37,0.3)" }}
           >
             Case Studies
           </span>
-          <h1 className="text-4xl sm:text-5xl md:text-7xl font-black font-poppins text-[#00263A] leading-[1.08] tracking-tight animate-hero-title">
+          <h1 className="text-4xl sm:text-5xl md:text-7xl font-black font-poppins text-[#3A3A3A] leading-[1.08] tracking-tight animate-hero-title">
             Modern software built<br />
-            <span style={{ color: "#09DFF3" }}>for real outcomes.</span>
+            <span style={{ color: "#FF7625" }}>for real outcomes.</span>
           </h1>
           <p className="text-sm sm:text-base md:text-lg text-slate-500 font-inter leading-relaxed animate-hero-sub">
             A decade of shipping software that actually performs — from fintech banking cores to AI fleet routing engines.
@@ -304,7 +304,7 @@ export default function Portfolio() {
               { value: "3", label: "Global Offices" },
             ].map((s) => (
               <div key={s.label} className="text-center">
-                <p className="text-2xl sm:text-3xl font-black font-poppins text-[#00263A]">{s.value}</p>
+                <p className="text-2xl sm:text-3xl font-black font-poppins text-[#3A3A3A]">{s.value}</p>
                 <p className="text-[10px] sm:text-[11px] font-mono uppercase tracking-widest text-slate-400 mt-0.5">{s.label}</p>
               </div>
             ))}
@@ -317,10 +317,10 @@ export default function Portfolio() {
             <button key={cat} onClick={() => setActiveFilter(cat)}
               className="text-xs font-bold font-mono uppercase tracking-widest px-5 py-2.5 rounded-full border transition-all duration-300"
               style={{
-                background: activeFilter === cat ? "#09DFF3" : "#fff",
-                color: activeFilter === cat ? "#001824" : "#64748b",
-                borderColor: activeFilter === cat ? "#09DFF3" : "#e2e8f0",
-                boxShadow: activeFilter === cat ? "0 0 16px rgba(9,223,243,0.4)" : "none",
+                background: activeFilter === cat ? "#FF7625" : "#fff",
+                color: activeFilter === cat ? "#FFFFFF" : "#64748b",
+                borderColor: activeFilter === cat ? "#FF7625" : "#e2e8f0",
+                boxShadow: activeFilter === cat ? "0 0 16px rgba(255,118,37,0.4)" : "none",
               }}
             >
               {cat}
@@ -338,17 +338,17 @@ export default function Portfolio() {
         {/* ── Impact Callout ─────────────────────────────────────── */}
         <section
           className="rounded-3xl p-10 md:p-14 flex flex-col md:flex-row items-center justify-between gap-10 relative overflow-hidden bg-white border border-slate-100"
-          style={{ boxShadow: "0 4px 40px rgba(0,38,58,0.06)" }}
+          style={{ boxShadow: "0 4px 40px rgba(58,58,58,0.06)" }}
         >
           <div className="absolute right-0 top-0 bottom-0 w-72 pointer-events-none"
-            style={{ background: "radial-gradient(ellipse at right, rgba(9,223,243,0.08) 0%, transparent 70%)" }} />
+            style={{ background: "radial-gradient(ellipse at right, rgba(255,118,37,0.08) 0%, transparent 70%)" }} />
 
           <div className="relative space-y-4 max-w-lg">
             <span className="inline-flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-widest px-3 py-1 rounded-full"
-              style={{ color: "#00263A", background: "rgba(9,223,243,0.1)", border: "1px solid rgba(9,223,243,0.25)" }}>
-              <TrendingUp className="w-3.5 h-3.5" /> Measurable Impact
+              style={{ color: "#3A3A3A", background: "rgba(255,118,37,0.1)", border: "1px solid rgba(255,118,37,0.25)" }}>
+              <TrendingUp className="w-3.5 h-3.5 text-[#FF7625]" /> Measurable Impact
             </span>
-            <h3 className="text-2xl md:text-3xl font-extrabold font-poppins text-[#00263A] leading-snug">
+            <h3 className="text-2xl md:text-3xl font-extrabold font-poppins text-[#3A3A3A] leading-snug">
               Empowering team velocity and database speed.
             </h3>
             <p className="text-sm text-slate-500 font-inter leading-relaxed">
@@ -356,7 +356,7 @@ export default function Portfolio() {
             </p>
           </div>
           <div className="relative flex-shrink-0 text-center p-8 rounded-2xl bg-slate-50 border border-slate-100">
-            <span className="block text-5xl font-black font-poppins text-[#00263A] mb-1">98.2%</span>
+            <span className="block text-5xl font-black font-poppins text-[#3A3A3A] mb-1">98.2%</span>
             <span className="text-xs font-mono uppercase tracking-widest text-slate-400">On-Time Sprint Delivery</span>
           </div>
         </section>
@@ -364,25 +364,25 @@ export default function Portfolio() {
         {/* ── CTA Banner ─────────────────────────────────────────── */}
         <section
           className="rounded-3xl p-12 md:p-16 text-center space-y-6 relative overflow-hidden"
-          style={{ background: "linear-gradient(135deg, #00263A 0%, #001824 70%, #003554 100%)" }}
+          style={{ background: "linear-gradient(135deg, #3A3A3A 0%, #1A1A1A 70%, #2A2A2A 100%)" }}
         >
           <div className="absolute w-96 h-96 rounded-full blur-[140px] top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none"
-            style={{ background: "rgba(9,223,243,0.18)" }} />
+            style={{ background: "rgba(255,118,37,0.18)" }} />
           <div className="relative z-10 max-w-2xl mx-auto space-y-5">
             <h2 className="text-3xl md:text-5xl font-extrabold font-poppins leading-tight"
               style={{ color: "#ffffff", textShadow: "0 2px 20px rgba(0,0,0,0.5)" }}>
               Let&apos;s build your<br />product roadmap.
             </h2>
-            <p className="text-base font-inter leading-relaxed" style={{ color: "#b2e8f0" }}>
+            <p className="text-base font-inter leading-relaxed text-orange-100">
               Our systems specialists will evaluate your requirements and compile a detailed project scope document.
             </p>
             <div className="pt-2">
               <Link href="/contact"
                 className="inline-flex items-center gap-3 text-sm font-bold font-poppins px-8 py-4 rounded-full transition-all duration-300 group"
                 style={{
-                  background: "linear-gradient(135deg, #09DFF3, #44BEFF)",
-                  color: "#001824",
-                  boxShadow: "0 0 36px rgba(9,223,243,0.45)",
+                  background: "linear-gradient(135deg, #FF7625, #FF9A5C)",
+                  color: "#FFFFFF",
+                  boxShadow: "0 0 36px rgba(255,118,37,0.45)",
                 }}
               >
                 Consult an Engineer

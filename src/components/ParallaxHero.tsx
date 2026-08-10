@@ -29,11 +29,11 @@ export default function ParallaxHero({ children }: { children?: React.ReactNode 
   const [selectedPill, setSelectedPill] = useState<string | null>(null);
 
   const wordsList = [
-    { text: "Code", color: "#09DFF3" },
-    { text: "Build", color: "#44BEFF" },
-    { text: "Create", color: "#38BDF8" },
-    { text: "Design", color: "#00B8CF" },
-    { text: "Scale", color: "#09DFF3" },
+    { text: "Code", color: "#FF7625" },
+    { text: "Build", color: "#FF9A5C" },
+    { text: "Create", color: "#FF8C42" },
+    { text: "Design", color: "#E56A10" },
+    { text: "Scale", color: "#FF7625" },
   ];
   const [wordIndex, setWordIndex] = useState(0);
   const [wordFade, setWordFade] = useState(true);
@@ -138,7 +138,7 @@ export default function ParallaxHero({ children }: { children?: React.ReactNode 
             position: "absolute",
             inset: 0,
             background:
-              "linear-gradient(135deg, rgba(0,38,58,0.85) 0%, rgba(0,24,36,0.78) 60%, rgba(9,223,243,0.15) 100%)",
+              "linear-gradient(135deg, rgba(58,58,58,0.85) 0%, rgba(26,26,26,0.78) 60%, rgba(255,118,37,0.15) 100%)",
           }}
         />
 
@@ -152,7 +152,7 @@ export default function ParallaxHero({ children }: { children?: React.ReactNode 
             height: "500px",
             transform: "translate(-50%, -50%)",
             borderRadius: "50%",
-            background: "radial-gradient(circle, rgba(9,223,243,0.22) 0%, rgba(68,190,255,0.08) 40%, transparent 70%)",
+            background: "radial-gradient(circle, rgba(255,118,37,0.22) 0%, rgba(255,154,92,0.08) 40%, transparent 70%)",
             pointerEvents: "none",
             transition: "left 0.15s ease-out, top 0.15s ease-out",
           }}
@@ -167,7 +167,7 @@ export default function ParallaxHero({ children }: { children?: React.ReactNode 
             width: "380px",
             height: "380px",
             borderRadius: "50%",
-            background: "radial-gradient(circle, rgba(9,223,243,0.18) 0%, transparent 70%)",
+            background: "radial-gradient(circle, rgba(255,118,37,0.18) 0%, transparent 70%)",
             pointerEvents: "none",
           }}
         />
@@ -179,7 +179,7 @@ export default function ParallaxHero({ children }: { children?: React.ReactNode 
             width: "280px",
             height: "280px",
             borderRadius: "50%",
-            background: "radial-gradient(circle, rgba(88,137,162,0.22) 0%, transparent 70%)",
+            background: "radial-gradient(circle, rgba(139,139,139,0.22) 0%, transparent 70%)",
             pointerEvents: "none",
           }}
         />
@@ -204,13 +204,13 @@ export default function ParallaxHero({ children }: { children?: React.ReactNode 
               display: "inline-flex",
               alignItems: "center",
               gap: "8px",
-              background: "rgba(9,223,243,0.15)",
-              border: "1px solid rgba(9,223,243,0.35)",
+              background: "rgba(255,118,37,0.15)",
+              border: "1px solid rgba(255,118,37,0.35)",
               borderRadius: "9999px",
               padding: "6px 18px",
               marginBottom: "20px",
               backdropFilter: "blur(8px)",
-              boxShadow: "0 0 20px rgba(9,223,243,0.2)",
+              boxShadow: "0 0 20px rgba(255,118,37,0.2)",
             }}
           >
             <span
@@ -218,7 +218,7 @@ export default function ParallaxHero({ children }: { children?: React.ReactNode 
                 width: "8px",
                 height: "8px",
                 borderRadius: "50%",
-                background: "#09DFF3",
+                background: "#FF7625",
                 display: "inline-block",
                 animation: "ping 1.5s cubic-bezier(0,0,0.2,1) infinite",
               }}
@@ -227,7 +227,7 @@ export default function ParallaxHero({ children }: { children?: React.ReactNode 
               style={{
                 fontSize: "11px",
                 fontWeight: 700,
-                color: "#09DFF3",
+                color: "#FF7625",
                 letterSpacing: "0.1em",
                 textTransform: "uppercase",
               }}
@@ -272,11 +272,11 @@ export default function ParallaxHero({ children }: { children?: React.ReactNode 
                     fontWeight: 700,
                     cursor: "pointer",
                     transition: "all 0.25s ease",
-                    background: isSelected ? "#09DFF3" : "rgba(255,255,255,0.08)",
-                    color: isSelected ? "#00263A" : "rgba(255,255,255,0.85)",
-                    border: isSelected ? "1px solid #09DFF3" : "1px solid rgba(255,255,255,0.18)",
+                    background: isSelected ? "#FF7625" : "rgba(255,255,255,0.08)",
+                    color: isSelected ? "#3A3A3A" : "rgba(255,255,255,0.85)",
+                    border: isSelected ? "1px solid #FF7625" : "1px solid rgba(255,255,255,0.18)",
                     transform: isSelected ? "scale(1.05)" : "scale(1)",
-                    boxShadow: isSelected ? "0 0 16px rgba(9,223,243,0.4)" : "none",
+                    boxShadow: isSelected ? "0 0 16px rgba(255,118,37,0.4)" : "none",
                   }}
                 >
                   {st.icon}
@@ -301,7 +301,7 @@ export default function ParallaxHero({ children }: { children?: React.ReactNode 
             Pioneering Tech Infrastructure to{" "}
             <span
               style={{
-                background: "linear-gradient(90deg, #09DFF3, #44BEFF, #38BDF8)",
+                background: "linear-gradient(90deg, #FF7625, #FF9A5C, #FF8C42)",
                 WebkitBackgroundClip: "text",
                 WebkitTextFillColor: "transparent",
                 backgroundClip: "text",
@@ -310,7 +310,7 @@ export default function ParallaxHero({ children }: { children?: React.ReactNode 
                 transition: "opacity 0.25s ease, transform 0.25s ease",
                 display: "inline-block",
                 fontWeight: 900,
-                filter: "drop-shadow(0 0 15px rgba(9, 223, 243, 0.45))",
+                filter: "drop-shadow(0 0 15px rgba(255, 118, 37, 0.45))",
               }}
               className="mx-1"
             >
@@ -319,7 +319,7 @@ export default function ParallaxHero({ children }: { children?: React.ReactNode 
             for{" "}
             <span
               style={{
-                background: "linear-gradient(90deg, #09DFF3, #44BEFF, #09DFF3)",
+                background: "linear-gradient(90deg, #FF7625, #FF9A5C, #FF7625)",
                 WebkitBackgroundClip: "text",
                 WebkitTextFillColor: "transparent",
                 backgroundClip: "text",
@@ -333,7 +333,7 @@ export default function ParallaxHero({ children }: { children?: React.ReactNode 
             style={{
               fontSize: "clamp(0.95rem, 1.8vw, 1.15rem)",
               lineHeight: 1.7,
-              color: "rgba(200,230,240,0.9)",
+              color: "rgba(200,200,200,0.9)",
               maxWidth: "680px",
               margin: "0 auto 32px",
               textShadow: "0 1px 8px rgba(0,0,0,0.4)",
@@ -348,8 +348,8 @@ export default function ParallaxHero({ children }: { children?: React.ReactNode 
             style={{
               maxWidth: "520px",
               margin: "0 auto 36px",
-              background: "rgba(0,18,28,0.75)",
-              border: "1px solid rgba(9,223,243,0.3)",
+              background: "rgba(20,20,20,0.75)",
+              border: "1px solid rgba(255,118,37,0.3)",
               borderRadius: "14px",
               padding: "10px 16px",
               backdropFilter: "blur(12px)",
@@ -360,8 +360,8 @@ export default function ParallaxHero({ children }: { children?: React.ReactNode 
               boxShadow: "0 8px 32px rgba(0,0,0,0.3)",
             }}
           >
-            <div style={{ display: "flex", alignItems: "center", gap: "8px", flexGrow: 1, fontFamily: "monospace", fontSize: "12px", color: "#09DFF3" }}>
-              <Terminal size={14} style={{ color: "#09DFF3" }} />
+            <div style={{ display: "flex", alignItems: "center", gap: "8px", flexGrow: 1, fontFamily: "monospace", fontSize: "12px", color: "#FF7625" }}>
+              <Terminal size={14} style={{ color: "#FF7625" }} />
               <span style={{ color: "rgba(255,255,255,0.9)" }}>{commandText}</span>
             </div>
             <span style={{ fontSize: "10px", fontFamily: "monospace", color: "#10B981", padding: "2px 8px", borderRadius: "6px", background: "rgba(16,185,129,0.15)", border: "1px solid rgba(16,185,129,0.3)" }}>
@@ -384,14 +384,14 @@ export default function ParallaxHero({ children }: { children?: React.ReactNode 
                 display: "inline-flex",
                 alignItems: "center",
                 gap: "8px",
-                background: "linear-gradient(135deg, #09DFF3, #44BEFF)",
-                color: "#00263A",
+                background: "linear-gradient(135deg, #FF7625, #FF9A5C)",
+                color: "#3A3A3A",
                 fontWeight: 700,
                 fontSize: "14px",
                 padding: "14px 32px",
                 borderRadius: "9999px",
                 textDecoration: "none",
-                boxShadow: "0 4px 24px rgba(9,223,243,0.45)",
+                boxShadow: "0 4px 24px rgba(255,118,37,0.45)",
                 transition: "all 0.3s ease",
               }}
             >
@@ -444,19 +444,19 @@ export default function ParallaxHero({ children }: { children?: React.ReactNode 
                     display: "inline-flex",
                     alignItems: "center",
                     gap: "6px",
-                    background: isSelected ? "rgba(9,223,243,0.2)" : "rgba(0,38,58,0.65)",
-                    border: isSelected ? "1px solid #09DFF3" : "1px solid rgba(9,223,243,0.25)",
+                    background: isSelected ? "rgba(255,118,37,0.2)" : "rgba(58,58,58,0.65)",
+                    border: isSelected ? "1px solid #FF7625" : "1px solid rgba(255,118,37,0.25)",
                     borderRadius: "9999px",
                     padding: "8px 18px",
                     fontSize: "12px",
-                    color: "rgba(200,235,245,0.95)",
+                    color: "rgba(200,200,200,0.95)",
                     backdropFilter: "blur(8px)",
                     cursor: "pointer",
                     transition: "all 0.25s ease",
                     transform: isSelected ? "scale(1.05)" : "scale(1)",
                   }}
                 >
-                  <span style={{ color: "#09DFF3" }}>{item.icon}</span>
+                  <span style={{ color: "#FF7625" }}>{item.icon}</span>
                   {item.label}
                   {isSelected && (
                     <span style={{ marginLeft: "4px", fontSize: "10px", color: "#10B981", fontWeight: 700 }}>
@@ -479,14 +479,14 @@ export default function ParallaxHero({ children }: { children?: React.ReactNode 
               opacity: 0.7,
             }}
           >
-            <span style={{ fontSize: "11px", letterSpacing: "0.15em", textTransform: "uppercase", color: "#09DFF3" }}>
+            <span style={{ fontSize: "11px", letterSpacing: "0.15em", textTransform: "uppercase", color: "#FF7625" }}>
               Scroll to explore
             </span>
             <div
               style={{
                 width: "1px",
                 height: "36px",
-                background: "linear-gradient(to bottom, #09DFF3, transparent)",
+                background: "linear-gradient(to bottom, #FF7625, transparent)",
                 animation: "scrollLine 1.8s ease-in-out infinite",
               }}
             />
@@ -497,7 +497,7 @@ export default function ParallaxHero({ children }: { children?: React.ReactNode 
       {/* ── Content section — pushed below by marginTop via JS ─── */}
       <div
         ref={contentWrapRef}
-        style={{ position: "relative", backgroundColor: "#f0f7fa", zIndex: 2 }}
+        style={{ position: "relative", backgroundColor: "#FFFFFF", zIndex: 2 }}
       >
         {children}
       </div>

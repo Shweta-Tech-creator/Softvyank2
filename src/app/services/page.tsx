@@ -24,12 +24,12 @@ function SimpleFAQ({ question, answer }: { question: string; answer: string }) {
   return (
     <div className="border-b border-gray-200/80 py-4">
       <button onClick={() => setOpen(!open)} className="w-full flex items-center justify-between text-left gap-4 group">
-        <span className="text-sm font-bold text-[#00263A] group-hover:text-[#09DFF3] transition-colors font-poppins">{question}</span>
-        <ChevronDown className={`w-4 h-4 flex-shrink-0 text-gray-400 transition-transform duration-300 ${open ? 'rotate-180 text-[#09DFF3]' : ''}`} />
+        <span className="text-sm font-bold text-[#3A3A3A] group-hover:text-[#FF7625] transition-colors font-poppins">{question}</span>
+        <ChevronDown className={`w-4 h-4 flex-shrink-0 text-gray-400 transition-transform duration-300 ${open ? 'rotate-180 text-[#FF7625]' : ''}`} />
       </button>
       <div className={`grid transition-all duration-300 ${open ? 'grid-rows-[1fr] opacity-100 mt-3' : 'grid-rows-[0fr] opacity-0'}`}>
         <div className="overflow-hidden">
-          <p className="text-sm text-[#466D81] font-inter leading-relaxed">{answer}</p>
+          <p className="text-sm text-[#666666] font-inter leading-relaxed">{answer}</p>
         </div>
       </div>
     </div>
@@ -55,7 +55,7 @@ export default function ServicesPage() {
       process: "Technical Audit → Database Architecture → Component-Driven Sprints → Optimization Audits",
       technologies: ["React", "Next.js", "Node.js", "TypeScript", "PostgreSQL", "GraphQL"],
       imageUrl: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900&auto=format&fit=crop&q=80",
-      color: "#09DFF3",
+      color: "#FF7625",
       Icon: Code2,
     },
     {
@@ -75,7 +75,7 @@ export default function ServicesPage() {
       process: "User Flows → UI Visual Sprints → Native Integration → App Store Compliance Audits",
       technologies: ["React Native", "Flutter", "Swift", "Kotlin", "SQLite", "Firebase"],
       imageUrl: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=900&auto=format&fit=crop&q=80",
-      color: "#44BEFF",
+      color: "#FF9A5C",
       Icon: Smartphone,
     },
     {
@@ -95,7 +95,7 @@ export default function ServicesPage() {
       process: "User Interviews → Wireframe Sprints → UI Mockups → Figma Code-Handover",
       technologies: ["Figma", "Adobe CC", "Tailwind CSS", "Framer", "Principle"],
       imageUrl: "https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?w=900&auto=format&fit=crop&q=80",
-      color: "#8B5CF6",
+      color: "#FF7625",
       Icon: Paintbrush,
     },
     {
@@ -115,7 +115,7 @@ export default function ServicesPage() {
       process: "Cloud Audit → Architecture Diagramming → Terraform Coding → Staging Audits",
       technologies: ["AWS", "Terraform", "Docker", "Kubernetes", "GitHub Actions", "Vercel"],
       imageUrl: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=900&auto=format&fit=crop&q=80",
-      color: "#3B82F6",
+      color: "#FF7625",
       Icon: Cloud,
     },
     {
@@ -135,7 +135,7 @@ export default function ServicesPage() {
       process: "Data Feasibility Analysis → Model Training → API Endpoint Wrapping → Dashboard Visuals",
       technologies: ["Python", "FastAPI", "PyTorch", "OpenAI API", "Docker", "Pandas"],
       imageUrl: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=900&auto=format&fit=crop&q=80",
-      color: "#EC4899",
+      color: "#FF9A5C",
       Icon: Cpu,
     },
     {
@@ -155,7 +155,7 @@ export default function ServicesPage() {
       process: "Vulnerability Scan → Threat Modeling → Vault Integration → Penetration Test Pass",
       technologies: ["SOC2", "Vault", "AES-256", "OAuth2", "Keycloak", "Docker"],
       imageUrl: "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=900&auto=format&fit=crop&q=80",
-      color: "#10B981",
+      color: "#FF7625",
       Icon: ShieldCheck,
     },
   ];
@@ -208,18 +208,18 @@ export default function ServicesPage() {
         <span
           className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full shadow-sm animate-hero-badge"
           style={{
-            color: "#00263A",
-            background: "rgba(9, 223, 243, 0.12)",
-            border: "1px solid rgba(9, 223, 243, 0.28)",
+            color: "#3A3A3A",
+            background: "rgba(255, 118, 37, 0.12)",
+            border: "1px solid rgba(255, 118, 37, 0.28)",
           }}
         >
-          <Sparkles className="w-3.5 h-3.5 text-[#09DFF3]" />
+          <Sparkles className="w-3.5 h-3.5 text-[#FF7625]" />
           Enterprise Service Lines
         </span>
-        <h1 className="text-3xl sm:text-4xl md:text-6xl font-extrabold font-poppins text-[#00263A] leading-tight animate-hero-title">
+        <h1 className="text-3xl sm:text-4xl md:text-6xl font-extrabold font-poppins text-[#3A3A3A] leading-tight animate-hero-title">
           Services engineered for high-velocity scale.
         </h1>
-        <p className="text-sm sm:text-base md:text-lg text-[#466D81] font-inter leading-relaxed animate-hero-sub">
+        <p className="text-sm sm:text-base md:text-lg text-[#666666] font-inter leading-relaxed animate-hero-sub">
           From custom application builds to multi-region cloud cluster configurations, we follow strict coding practices, clear timelines, and write typed, maintainable code.
         </p>
       </section>
@@ -239,7 +239,7 @@ export default function ServicesPage() {
               } items-center gap-12 lg:gap-16 rounded-3xl p-8 lg:p-12 transition-all duration-1000 shadow-2xl relative overflow-hidden scroll-mt-28`}
               style={{
                 background: "rgba(255, 255, 255, 0.94)",
-                border: "1.5px solid rgba(88, 137, 162, 0.18)",
+                border: "1.5px solid rgba(139, 139, 139, 0.18)",
                 backdropFilter: "blur(16px)",
               }}
             >
@@ -277,22 +277,22 @@ export default function ServicesPage() {
                     </span>
                   </div>
 
-                  <h2 className="text-2xl md:text-4xl font-extrabold font-poppins text-[#00263A]">
+                  <h2 className="text-2xl md:text-4xl font-extrabold font-poppins text-[#3A3A3A]">
                     {service.title}
                   </h2>
-                  <h3 className="text-sm font-semibold font-mono text-[#466D81]">
+                  <h3 className="text-sm font-semibold font-mono text-[#6B6B6B]">
                     {service.subtitle}
                   </h3>
                 </div>
 
-                <p className="text-sm md:text-base leading-relaxed text-[#466D81] font-inter">
+                <p className="text-sm md:text-base leading-relaxed text-[#6B6B6B] font-inter">
                   {service.description}
                 </p>
 
                 {/* Features Checklist */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
                   {service.features.map((feature) => (
-                    <div key={feature} className="flex items-start space-x-2 text-xs md:text-sm text-[#00263A] font-inter">
+                    <div key={feature} className="flex items-start space-x-2 text-xs md:text-sm text-[#3A3A3A] font-inter">
                       <CheckCircle2 className="w-4 h-4 flex-shrink-0 mt-0.5" style={{ color: service.color }} />
                       <span>{feature}</span>
                     </div>
@@ -305,7 +305,7 @@ export default function ServicesPage() {
                   style={{
                     background: `${service.color}10`,
                     borderLeft: `3px solid ${service.color}`,
-                    color: "#00263A",
+                    color: "#3A3A3A",
                   }}
                 >
                   <strong className="block mb-1 font-poppins font-bold uppercase tracking-wider text-[10px]" style={{ color: service.color }}>
@@ -316,7 +316,7 @@ export default function ServicesPage() {
 
                 {/* Tech Stack Pills */}
                 <div className="space-y-2">
-                  <span className="text-[11px] font-extrabold text-[#00263A] uppercase tracking-wider block font-mono">
+                  <span className="text-[11px] font-extrabold text-[#3A3A3A] uppercase tracking-wider block font-mono">
                     Engineering Stack
                   </span>
                   <div className="flex flex-wrap gap-2">
@@ -325,9 +325,9 @@ export default function ServicesPage() {
                         key={tech}
                         className="text-[11px] font-mono font-semibold px-3 py-1 rounded-lg"
                         style={{
-                          color: "#00263A",
-                          background: "rgba(9, 223, 243, 0.08)",
-                          border: "1px solid rgba(9, 223, 243, 0.18)",
+                          color: "#3A3A3A",
+                          background: "rgba(255, 118, 37, 0.08)",
+                          border: "1px solid rgba(255, 118, 37, 0.18)",
                         }}
                       >
                         {tech}
@@ -348,7 +348,7 @@ export default function ServicesPage() {
                   <div
                     className="absolute inset-0 opacity-30 group-hover:opacity-10 transition-opacity duration-500"
                     style={{
-                      background: `linear-gradient(135deg, ${service.color}40 0%, #00263A80 100%)`,
+                      background: `linear-gradient(135deg, ${service.color}40 0%, #3A3A3A80 100%)`,
                     }}
                   />
                 </div>
@@ -363,14 +363,14 @@ export default function ServicesPage() {
         <div className="lg:col-span-4 space-y-4 text-left">
           <span
             className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full"
-            style={{ color: "#00263A", background: "rgba(9,223,243,0.12)", border: "1px solid rgba(9,223,243,0.25)" }}
+            style={{ color: "#3A3A3A", background: "rgba(255, 118, 37,0.12)", border: "1px solid rgba(255, 118, 37,0.25)" }}
           >
             Have Questions?
           </span>
-          <h2 className="text-2xl md:text-4xl font-extrabold font-poppins text-[#00263A]">
+          <h2 className="text-2xl md:text-4xl font-extrabold font-poppins text-[#3A3A3A]">
             Frequently Asked Questions
           </h2>
-          <p className="text-sm text-[#466D81] font-inter leading-relaxed">
+          <p className="text-sm text-[#6B6B6B] font-inter leading-relaxed">
             Can't find the answer you need? Contact our engineering team for specialized architecture assistance.
           </p>
         </div>
@@ -384,17 +384,17 @@ export default function ServicesPage() {
 
       {/* ── 4. CTA Section ────────────────────────────────────── */}
       <section
-        className="rounded-3xl text-white p-12 md:p-16 text-center space-y-6 relative overflow-hidden shadow-2xl border border-cyan-500/30"
+        className="rounded-3xl text-white p-12 md:p-16 text-center space-y-6 relative overflow-hidden shadow-2xl border border-orange-500/20"
         style={{
-          background: "linear-gradient(135deg, #00263A 0%, #001824 70%, #003554 100%)",
+          background: "linear-gradient(135deg, #3A3A3A 0%, #1A1A1A 70%, #2A2A2A 100%)",
         }}
       >
-        <div className="absolute w-80 h-80 rounded-full bg-[#09DFF3]/20 blur-[120px] top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none" />
+        <div className="absolute w-80 h-80 rounded-full bg-[#FF7625]/20 blur-[120px] top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none" />
         <div className="relative z-10 max-w-2xl mx-auto space-y-6">
           <h2 className="text-3xl md:text-5xl font-extrabold font-poppins text-white leading-tight">
             Let’s scope your development project.
           </h2>
-          <p className="text-sm md:text-base text-cyan-100 font-inter leading-relaxed">
+          <p className="text-sm md:text-base text-orange-100 font-inter leading-relaxed">
             Our systems engineering specialists will detail database structures, user interfaces, security models, and hosting systems.
           </p>
           <div className="pt-2 flex justify-center">

@@ -37,7 +37,7 @@ export default function AlternatingServicesSection() {
       ],
       imageUrl: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900&auto=format&fit=crop&q=80",
       href: "/services#web-development",
-      color: "#09DFF3",
+      color: "#FF7625",
       icon: Globe,
     },
     {
@@ -55,7 +55,7 @@ export default function AlternatingServicesSection() {
       ],
       imageUrl: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=900&auto=format&fit=crop&q=80",
       href: "/services#mobile-development",
-      color: "#44BEFF",
+      color: "#FF9A5C",
       icon: Smartphone,
     },
     {
@@ -161,18 +161,18 @@ export default function AlternatingServicesSection() {
         <span
           className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full shadow-sm"
           style={{
-            color: "#00263A",
-            background: "rgba(9, 223, 243, 0.12)",
-            border: "1px solid rgba(9, 223, 243, 0.28)",
+            color: "#3A3A3A",
+            background: "rgba(255, 118, 37, 0.12)",
+            border: "1px solid rgba(255, 118, 37, 0.28)",
           }}
         >
-          <Sparkles className="w-3.5 h-3.5 text-[#09DFF3]" />
+          <Sparkles className="w-3.5 h-3.5 text-[#FF7625]" />
           What We Deliver
         </span>
-        <h2 className="text-3xl md:text-5xl font-extrabold font-poppins text-[#00263A] leading-tight">
+        <h2 className="text-3xl md:text-5xl font-extrabold font-poppins text-[#3A3A3A] leading-tight">
           Tailored Engineering &amp; Design Solutions
         </h2>
-        <p className="text-sm md:text-base text-[#466D81] font-inter">
+        <p className="text-sm md:text-base text-[#6B6B6B] font-inter">
           Explore our core service lines featuring interactive image cards, scroll-triggered slide-in animations, and enterprise specifications.
         </p>
       </div>
@@ -191,7 +191,7 @@ export default function AlternatingServicesSection() {
               } items-center gap-12 lg:gap-16 rounded-3xl p-8 lg:p-12 transition-all duration-1000 shadow-2xl relative overflow-hidden`}
               style={{
                 background: "rgba(255, 255, 255, 0.92)",
-                border: "1.5px solid rgba(88, 137, 162, 0.18)",
+                border: "1.5px solid rgba(139, 139, 139, 0.18)",
                 backdropFilter: "blur(16px)",
               }}
             >
@@ -229,22 +229,22 @@ export default function AlternatingServicesSection() {
                     </span>
                   </div>
 
-                  <h3 className="text-2xl md:text-4xl font-extrabold font-poppins text-[#00263A]">
+                  <h3 className="text-2xl md:text-4xl font-extrabold font-poppins text-[#3A3A3A]">
                     {service.title}
                   </h3>
-                  <h4 className="text-sm font-semibold font-mono text-[#466D81]">
+                  <h4 className="text-sm font-semibold font-mono text-[#6B6B6B]">
                     {service.subtitle}
                   </h4>
                 </div>
 
-                <p className="text-sm md:text-base leading-relaxed text-[#466D81] font-inter">
+                <p className="text-sm md:text-base leading-relaxed text-[#6B6B6B] font-inter">
                   {service.description}
                 </p>
 
                 {/* Feature Bullet List */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
                   {service.features.map((feat) => (
-                    <div key={feat} className="flex items-start space-x-2.5 text-xs md:text-sm text-[#00263A] font-inter">
+                    <div key={feat} className="flex items-start space-x-2.5 text-xs md:text-sm text-[#3A3A3A] font-inter">
                       <CheckCircle2 className="w-4 h-4 flex-shrink-0 mt-0.5" style={{ color: service.color }} />
                       <span>{feat}</span>
                     </div>
@@ -256,7 +256,7 @@ export default function AlternatingServicesSection() {
                     href={service.href}
                     className="inline-flex items-center gap-2 text-sm font-bold px-6 py-3 rounded-full transition-all duration-300 shadow-md group"
                     style={{
-                      background: "#00263A",
+                      background: "#3A3A3A",
                       color: "#ffffff",
                     }}
                   >
@@ -278,7 +278,7 @@ export default function AlternatingServicesSection() {
                   <div
                     className="absolute inset-0 opacity-30 group-hover:opacity-10 transition-opacity duration-500"
                     style={{
-                      background: `linear-gradient(135deg, ${service.color}40 0%, #00263A80 100%)`,
+                      background: `linear-gradient(135deg, ${service.color}40 0%, #3A3A3A80 100%)`,
                     }}
                   />
                 </div>

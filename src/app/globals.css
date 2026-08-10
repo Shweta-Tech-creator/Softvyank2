@@ -2,14 +2,14 @@
 
 @theme {
   /* ─── Softvyank Brand Palette ──────────────────────────── */
-  --color-primary: #09DFF3;          /* Brand Cyan — accent, CTAs, highlights */
-  --color-primary-dark: #00B8CF;     /* Darker cyan for hover states */
-  --color-navy: #00263A;             /* Deep Navy — headings, dark surfaces */
-  --color-navy-deep: #001824;        /* Deepest Navy — hero bg, CTA sections */
-  --color-steel: #5889A2;            /* Steel Blue — supporting tones */
-  --color-steel-mid: #466D81;        /* Mid Steel — muted text, borders */
-  --color-charcoal: #00263A;         /* Body headings — brand navy */
-  --color-muted-text: #466D81;       /* Muted text — steel blue-gray */
+  --color-primary: #FF7625;          /* Logo Accent Orange — CTAs, highlights */
+  --color-primary-dark: #E05F12;     /* Darker orange for hover states */
+  --color-navy: #3A3A3A;             /* Charcoal — headings, dark surfaces */
+  --color-navy-deep: #1A1A1A;        /* Deep Charcoal — hero bg, dark CTA sections */
+  --color-steel: #666666;            /* Neutral Gray — supporting tones */
+  --color-steel-mid: #555555;        /* Mid Gray — muted text, borders */
+  --color-charcoal: #3A3A3A;         /* Body headings */
+  --color-muted-text: #666666;       /* Muted text */
 
   --font-poppins: var(--font-poppins);
   --font-inter: var(--font-inter);
@@ -78,8 +78,8 @@
 }
 
 :root {
-  --background: #f0f7fa;
-  --foreground: #00263A;
+  --background: #FFFFFF;
+  --foreground: #3A3A3A;
 }
 
 /* Base resets */
@@ -96,8 +96,8 @@ html {
 }
 
 body {
-  background-color: #f0f7fa;
-  color: #00263A;
+  background-color: #FFFFFF;
+  color: #3A3A3A;
   font-family: var(--font-inter), system-ui, sans-serif;
   overflow-x: hidden;
 }
@@ -107,12 +107,12 @@ h1, h2, h3, h4, h5, h6 {
   color: inherit;
 }
 
-/* ─── Glassmorphism (light, brand-tinted) ───────────────── */
+/* ─── Glassmorphism ───────────────── */
 .glass-panel {
-  background: rgba(255, 255, 255, 0.80);
+  background: rgba(255, 255, 255, 0.85);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(88, 137, 162, 0.15);
+  border: 1px solid rgba(58, 58, 58, 0.1);
 }
 
 .glass-panel-hover {
@@ -121,23 +121,23 @@ h1, h2, h3, h4, h5, h6 {
 
 .glass-panel-hover:hover {
   background: rgba(255, 255, 255, 0.95);
-  border-color: rgba(9, 223, 243, 0.25);
+  border-color: rgba(255, 118, 37, 0.3);
   transform: translateY(-6px);
-  box-shadow: 0px 20px 40px rgba(0, 38, 58, 0.08), 0px 10px 20px rgba(9, 223, 243, 0.06);
+  box-shadow: 0px 20px 40px rgba(58, 58, 58, 0.08), 0px 10px 20px rgba(255, 118, 37, 0.08);
 }
 
 /* ─── Shadows ───────────────────────────────────────────── */
 .shadow-soft {
-  box-shadow: 0px 4px 30px rgba(0, 38, 58, 0.04), 0px 10px 50px rgba(88, 137, 162, 0.06);
+  box-shadow: 0px 4px 30px rgba(0, 0, 0, 0.04), 0px 10px 50px rgba(0, 0, 0, 0.05);
 }
 
 .shadow-soft-hover:hover {
-  box-shadow: 0px 20px 40px rgba(0, 38, 58, 0.10), 0px 10px 20px rgba(9, 223, 243, 0.08);
+  box-shadow: 0px 20px 40px rgba(0, 0, 0, 0.08), 0px 10px 20px rgba(255, 118, 37, 0.1);
 }
 
 /* ─── Brand gradient text helper ───────────────────────── */
 .text-brand-gradient {
-  background: linear-gradient(90deg, #09DFF3, #44BEFF);
+  background: linear-gradient(90deg, #FF7625, #FF9A5C);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -146,7 +146,7 @@ h1, h2, h3, h4, h5, h6 {
 /* ─── Horizontal scroll vignette ───────────────────────── */
 .vignette-fade {
   pointer-events: none;
-  background: linear-gradient(90deg, #f0f7fa 0%, transparent 15%, transparent 85%, #f0f7fa 100%);
+  background: linear-gradient(90deg, #FFFFFF 0%, transparent 15%, transparent 85%, #FFFFFF 100%);
 }
 
 /* ─── Scrollbar ─────────────────────────────────────────── */
@@ -166,67 +166,36 @@ h1, h2, h3, h4, h5, h6 {
   to { stroke-dashoffset: 0; }
 }
 
-/* ─── Intro Logo (SVG stroke draw) ─────────────────────── */
-.NavLogo:not(:root) {
-  overflow: visible;
+/* ─── Logo Keyframe Animations ────────────────────────── */
+@keyframes logoArcDraw {
+  from { stroke-dashoffset: 340; opacity: 0; }
+  30%  { opacity: 1; }
+  to   { stroke-dashoffset: 0; opacity: 1; }
 }
 
-.bayleyssvg {
-  display: block;
-  margin: 0 auto;
+@keyframes logoDashDraw {
+  from { stroke-dashoffset: 80; opacity: 0; }
+  to   { stroke-dashoffset: 0; opacity: 1; }
 }
 
-#bayleys {
-  stroke: #5889A2;
-  stroke-width: 1.5px;
-  animation: logo 4.5s linear forwards;
+@keyframes logoTextFade {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
 }
 
-@keyframes logo {
-  0% {
-    stroke-width: 2px;
-    stroke-dashoffset: 1200;
-    fill-opacity: 0;
-  }
-  45% {
-    fill-opacity: 0;
-    stroke-width: 1.5px;
-  }
-  100% {
-    stroke-dashoffset: 0;
-    fill-opacity: 1;
-    stroke-width: 0px;
-  }
+.animate-logo-arc {
+  stroke-dasharray: 340;
+  animation: logoArcDraw 0.75s cubic-bezier(0.4,0,0.2,1) 0.28s forwards;
 }
 
-/* ─── Interactive Logo keyframes ────────────────────────── */
-.animate-logo-piece {
-  animation: logoPieceAnim 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+.animate-logo-dash {
+  stroke-dasharray: 80;
+  animation: logoDashDraw 0.35s cubic-bezier(0.4,0,0.2,1) 0.05s forwards;
 }
 
-.animate-logo-shadow {
-  animation: logoShadowAnim 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-}
-
-.animate-logo-name {
-  animation: logoNameAnim 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-}
-
-@keyframes logoPieceAnim {
-  0% { stroke-dasharray: 1000; stroke-dashoffset: 1000; fill-opacity: 0; }
-  40% { stroke-dashoffset: 0; fill-opacity: 0; }
-  100% { stroke-dashoffset: 0; fill-opacity: 1; }
-}
-
-@keyframes logoShadowAnim {
-  0% { fill-opacity: 0; }
-  40% { fill-opacity: 0; }
-  100% { fill-opacity: 1; }
-}
-
-@keyframes logoNameAnim {
-  0% { opacity: 0; transform: translate(430px, 275px); }
-  100% { opacity: 1; transform: translate(380px, 275px); }
+.animate-logo-text {
+  animation: logoTextFade 0.55s cubic-bezier(0.16, 1, 0.3, 1) 0.65s forwards;
+  opacity: 0;
 }
 
 /* ─── Navbar transparent mode overrides ─────────────────── */
@@ -234,8 +203,8 @@ h1, h2, h3, h4, h5, h6 {
   color: rgba(255, 255, 255, 0.9);
 }
 .navbar-transparent .nav-link:hover {
-  color: #09DFF3;
+  color: #FF7625;
 }
 .navbar-transparent .nav-link-active {
-  color: #09DFF3;
+  color: #FF7625;
 }

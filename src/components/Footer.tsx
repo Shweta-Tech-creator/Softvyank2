@@ -25,16 +25,17 @@ export default function Footer() {
   ];
 
   return (
-    <footer style={{ background: "#00263A", color: "white" }}>
+    <footer style={{ background: "#FFFFFF", color: "#1e293b" }}>
       <div className="max-w-7xl mx-auto px-6 lg:px-8 py-16 lg:py-20">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8">
 
           {/* Brand Info */}
           <div className="space-y-6">
             <Link href="/" className="flex items-center">
-              <SoftvyankLogo variant="mono" className="h-10 w-auto" />
+              {/* Using standard color variant since background is now white */}
+              <SoftvyankLogo variant="color" className="h-14 w-auto" />
             </Link>
-            <p className="text-sm leading-relaxed font-inter" style={{ color: "#7aafc6" }}>
+            <p className="text-sm leading-relaxed font-inter text-slate-600">
               Softvyank is a premium digital agency delivering enterprise-level technology solutions.
               We design and build software that scales businesses and empowers teams.
             </p>
@@ -44,9 +45,9 @@ export default function Footer() {
                 href="#"
                 className="w-9 h-9 flex items-center justify-center rounded-full transition-all duration-300"
                 style={{
-                  background: "rgba(9,223,243,0.1)",
-                  border: "1px solid rgba(9,223,243,0.2)",
-                  color: "#7aafc6",
+                  background: "rgba(255,118,37,0.1)",
+                  border: "1px solid rgba(255,118,37,0.2)",
+                  color: "#FF7625",
                 }}
                 aria-label="LinkedIn"
               >
@@ -60,9 +61,9 @@ export default function Footer() {
                 href="#"
                 className="w-9 h-9 flex items-center justify-center rounded-full transition-all duration-300"
                 style={{
-                  background: "rgba(9,223,243,0.1)",
-                  border: "1px solid rgba(9,223,243,0.2)",
-                  color: "#7aafc6",
+                  background: "rgba(255,118,37,0.1)",
+                  border: "1px solid rgba(255,118,37,0.2)",
+                  color: "#FF7625",
                 }}
                 aria-label="Twitter"
               >
@@ -77,7 +78,7 @@ export default function Footer() {
           <div>
             <h3
               className="text-xs font-bold uppercase tracking-wider font-poppins mb-6"
-              style={{ color: "#09DFF3" }}
+              style={{ color: "#FF7625" }}
             >
               Services
             </h3>
@@ -86,10 +87,9 @@ export default function Footer() {
                 <li key={link.name}>
                   <Link
                     href={link.href}
-                    className="text-sm font-inter transition-colors"
-                    style={{ color: "#7aafc6" }}
-                    onMouseEnter={(e) => (e.currentTarget.style.color = "#09DFF3")}
-                    onMouseLeave={(e) => (e.currentTarget.style.color = "#7aafc6")}
+                    className="text-sm font-inter transition-colors text-slate-600"
+                    onMouseEnter={(e) => (e.currentTarget.style.color = "#FF7625")}
+                    onMouseLeave={(e) => (e.currentTarget.style.color = "#475569")}
                   >
                     {link.name}
                   </Link>
@@ -102,7 +102,7 @@ export default function Footer() {
           <div>
             <h3
               className="text-xs font-bold uppercase tracking-wider font-poppins mb-6"
-              style={{ color: "#09DFF3" }}
+              style={{ color: "#FF7625" }}
             >
               Company
             </h3>
@@ -111,10 +111,9 @@ export default function Footer() {
                 <li key={link.name}>
                   <Link
                     href={link.href}
-                    className="text-sm font-inter transition-colors"
-                    style={{ color: "#7aafc6" }}
-                    onMouseEnter={(e) => (e.currentTarget.style.color = "#09DFF3")}
-                    onMouseLeave={(e) => (e.currentTarget.style.color = "#7aafc6")}
+                    className="text-sm font-inter transition-colors text-slate-600"
+                    onMouseEnter={(e) => (e.currentTarget.style.color = "#FF7625")}
+                    onMouseLeave={(e) => (e.currentTarget.style.color = "#475569")}
                   >
                     {link.name}
                   </Link>
@@ -127,11 +126,11 @@ export default function Footer() {
           <div className="space-y-4">
             <h3
               className="text-xs font-bold uppercase tracking-wider font-poppins"
-              style={{ color: "#09DFF3" }}
+              style={{ color: "#FF7625" }}
             >
               Stay Updated
             </h3>
-            <p className="text-sm font-inter leading-relaxed" style={{ color: "#7aafc6" }}>
+            <p className="text-sm font-inter leading-relaxed text-slate-600">
               Subscribe to our monthly newsletter for engineering insights and industry trends.
             </p>
             <form onSubmit={(e) => e.preventDefault()} className="flex flex-col space-y-3">
@@ -140,19 +139,19 @@ export default function Footer() {
                   type="email"
                   placeholder="Your business email"
                   required
-                  className="w-full rounded-full px-5 py-3 text-sm font-inter transition-all focus:outline-none"
+                  className="w-full rounded-full px-5 py-3 text-sm font-inter transition-all focus:outline-none placeholder:text-slate-400"
                   style={{
-                    background: "rgba(9,223,243,0.07)",
-                    border: "1px solid rgba(9,223,243,0.2)",
-                    color: "white",
+                    background: "#f8fafc",
+                    border: "1px solid rgba(255,118,37,0.3)",
+                    color: "#0f172a",
                   }}
-                  onFocus={(e) => (e.currentTarget.style.borderColor = "rgba(9,223,243,0.6)")}
-                  onBlur={(e) => (e.currentTarget.style.borderColor = "rgba(9,223,243,0.2)")}
+                  onFocus={(e) => (e.currentTarget.style.borderColor = "#FF7625")}
+                  onBlur={(e) => (e.currentTarget.style.borderColor = "rgba(255,118,37,0.3)")}
                 />
                 <button
                   type="submit"
-                  className="absolute right-1.5 top-1.5 w-9 h-9 flex items-center justify-center rounded-full transition-colors"
-                  style={{ background: "#09DFF3", color: "#00263A" }}
+                  className="absolute right-1.5 top-1.5 w-9 h-9 flex items-center justify-center rounded-full transition-colors hover:opacity-90"
+                  style={{ background: "#FF7625", color: "#FFFFFF" }}
                   aria-label="Subscribe"
                 >
                   <ArrowRight className="w-4 h-4" />
@@ -165,25 +164,21 @@ export default function Footer() {
         {/* Footer Bottom */}
         <div
           className="mt-16 pt-8 flex flex-col md:flex-row items-center justify-between gap-4"
-          style={{ borderTop: "1px solid rgba(9,223,243,0.12)" }}
+          style={{ borderTop: "1px solid rgba(0,0,0,0.1)" }}
         >
-          <p className="text-xs font-inter" style={{ color: "#466D81" }}>
+          <p className="text-xs font-inter text-slate-500">
             &copy; {currentYear} Softvyank. All rights reserved.
           </p>
-          <div className="flex space-x-6 text-xs font-inter" style={{ color: "#466D81" }}>
+          <div className="flex space-x-6 text-xs font-inter text-slate-500">
             <a
               href="#"
-              className="transition-colors"
-              onMouseEnter={(e) => (e.currentTarget.style.color = "#09DFF3")}
-              onMouseLeave={(e) => (e.currentTarget.style.color = "#466D81")}
+              className="transition-colors hover:text-[#FF7625]"
             >
               Privacy Policy
             </a>
             <a
               href="#"
-              className="transition-colors"
-              onMouseEnter={(e) => (e.currentTarget.style.color = "#09DFF3")}
-              onMouseLeave={(e) => (e.currentTarget.style.color = "#466D81")}
+              className="transition-colors hover:text-[#FF7625]"
             >
               Terms of Service
             </a>

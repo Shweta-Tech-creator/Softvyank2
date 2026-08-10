@@ -29,13 +29,13 @@ export default function Button({
   const variants = {
     // Deep navy background + white text — primary brand action
     primary:
-      "bg-[#00263A] hover:bg-[#09DFF3] text-white hover:text-[#00263A] shadow-md hover:shadow-lg hover:shadow-[#09DFF3]/20 hover:-translate-y-0.5 active:translate-y-0 py-3.5 px-8 border-2 border-[#00263A] hover:border-[#09DFF3]",
+      "bg-[#3A3A3A] hover:bg-[#FF7625] text-white hover:text-[#3A3A3A] shadow-md hover:shadow-lg hover:shadow-[#FF7625]/20 hover:-translate-y-0.5 active:translate-y-0 py-3.5 px-8 border-2 border-[#3A3A3A] hover:border-[#FF7625]",
     // Outlined / ghost — secondary action
     secondary:
-      "bg-transparent border-2 border-[#5889A2] hover:border-[#09DFF3] text-[#00263A] hover:text-[#09DFF3] py-3 px-8 hover:-translate-y-0.5",
+      "bg-transparent border-2 border-[#8B8B8B] hover:border-[#FF7625] text-[#3A3A3A] hover:text-[#FF7625] py-3 px-8 hover:-translate-y-0.5",
     // Solid cyan — highlighted accent action
     cyan:
-      "bg-[#09DFF3] hover:bg-[#00B8CF] text-[#00263A] shadow-md hover:shadow-lg hover:shadow-[#09DFF3]/30 hover:-translate-y-0.5 active:translate-y-0 py-3.5 px-8",
+      "bg-[#FF7625] hover:bg-[#E56A10] text-[#3A3A3A] shadow-md hover:shadow-lg hover:shadow-[#FF7625]/30 hover:-translate-y-0.5 active:translate-y-0 py-3.5 px-8",
   };
 
   const content = (

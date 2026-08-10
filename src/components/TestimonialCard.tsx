@@ -18,8 +18,8 @@ export default function TestimonialCard({
 }: TestimonialCardProps) {
   // Brand avatar colors
   const colors = [
-    { bg: "rgba(9,223,243,0.15)", text: "#09DFF3", border: "rgba(9,223,243,0.3)" },
-    { bg: "rgba(68,190,255,0.15)", text: "#44BEFF", border: "rgba(68,190,255,0.3)" },
+    { bg: "rgba(255, 118, 37,0.15)", text: "#FF7625", border: "rgba(255, 118, 37,0.3)" },
+    { bg: "rgba(255, 154, 92,0.15)", text: "#FF9A5C", border: "rgba(255, 154, 92,0.3)" },
     { bg: "rgba(139,92,246,0.15)", text: "#8B5CF6", border: "rgba(139,92,246,0.3)" },
   ];
 
@@ -36,15 +36,15 @@ export default function TestimonialCard({
       className="group relative p-8 rounded-3xl transition-all duration-500 transform hover:-translate-y-2 flex flex-col justify-between overflow-hidden shadow-soft hover:shadow-2xl"
       style={{
         background: "rgba(255, 255, 255, 0.88)",
-        border: "1.5px solid rgba(88, 137, 162, 0.18)",
+        border: "1.5px solid rgba(139, 139, 139, 0.18)",
         backdropFilter: "blur(16px)",
       }}
     >
       {/* Top Border Glow Accent */}
-      <div className="absolute top-0 left-0 right-0 h-[3px] bg-gradient-to-r from-[#09DFF3] via-[#44BEFF] to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+      <div className="absolute top-0 left-0 right-0 h-[3px] bg-gradient-to-r from-[#FF7625] via-[#FF9A5C] to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
 
       {/* Decorative Quote Icon Background */}
-      <div className="absolute top-6 right-8 text-[#09DFF3]/15 transition-transform duration-500 group-hover:scale-110 group-hover:rotate-6">
+      <div className="absolute top-6 right-8 text-[#FF7625]/15 transition-transform duration-500 group-hover:scale-110 group-hover:rotate-6">
         <Quote className="w-14 h-14" />
       </div>
 
@@ -57,11 +57,11 @@ export default function TestimonialCard({
               className="w-4 h-4 fill-amber-400 text-amber-400 drop-shadow-sm"
             />
           ))}
-          <span className="text-xs font-mono font-bold text-[#00263A] ml-2">5.0</span>
+          <span className="text-xs font-mono font-bold text-[#3A3A3A] ml-2">5.0</span>
         </div>
 
         {/* Quote Text */}
-        <p className="text-base font-inter leading-relaxed italic text-[#00263A] mb-8 pr-4">
+        <p className="text-base font-inter leading-relaxed italic text-[#3A3A3A] mb-8 pr-4">
           &ldquo;{quote}&rdquo;
         </p>
       </div>
@@ -81,12 +81,12 @@ export default function TestimonialCard({
             {avatarInitials}
           </div>
           <div className="font-inter">
-            <h4 className="text-sm font-extrabold text-[#00263A] flex items-center gap-1">
+            <h4 className="text-sm font-extrabold text-[#3A3A3A] flex items-center gap-1">
               {author}
               <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500" />
             </h4>
-            <p className="text-xs text-[#466D81]">
-              {role}, <span className="font-semibold text-[#00263A]">{company}</span>
+            <p className="text-xs text-[#6B6B6B]">
+              {role}, <span className="font-semibold text-[#3A3A3A]">{company}</span>
             </p>
           </div>
         </div>

@@ -30,8 +30,8 @@ export default function InteractiveTechStudio() {
       badge: "Sub-Second Web Engines",
       title: "Headless Next.js & GraphQL Ecosystems",
       description: "Custom enterprise portals engineered with server-side rendering, strict TypeScript schemas, and global CDN edge caching.",
-      gradient: "from-[#09DFF3] via-[#44BEFF] to-[#00263A]",
-      color: "#09DFF3",
+      gradient: "from-[#FF7625] via-[#FF9A5C] to-[#3A3A3A]",
+      color: "#FF7625",
       tech: ["Next.js 16", "React 19", "GraphQL", "Tailwind CSS", "Vercel Edge"],
       codeSnippet: `// Softvyank High-Scale Web Route Handler
 export async function GET(request: Request) {
@@ -44,7 +44,7 @@ export async function GET(request: Request) {
 }`,
       stats: [
         { label: "Lighthouse Score", value: "99 / 100", color: "#10B981" },
-        { label: "TTFB Latency", value: "<14ms", color: "#09DFF3" },
+        { label: "TTFB Latency", value: "<14ms", color: "#FF7625" },
         { label: "Bundle Overhead", value: "28kb Gzip", color: "#6366F1" },
       ],
     },
@@ -52,7 +52,7 @@ export async function GET(request: Request) {
       badge: "Cross-Platform Parity",
       title: "Native iOS & Android React Ecosystems",
       description: "Local-first mobile applications featuring biometric encryption, offline SQLite database sync, and 120Hz micro-interactions.",
-      gradient: "from-[#8B5CF6] via-[#EC4899] to-[#00263A]",
+      gradient: "from-[#8B5CF6] via-[#EC4899] to-[#3A3A3A]",
       color: "#8B5CF6",
       tech: ["React Native", "Swift Native", "Kotlin", "SQLite", "Firebase"],
       codeSnippet: `// Local-First Biometric Encryption Vault
@@ -75,7 +75,7 @@ export const authenticateUserSession = async () => {
       badge: "Multi-Region Distributed Cloud",
       title: "Containerized Kubernetes Cluster Infra",
       description: "Infrastructure as Code configurations automating load balancing, multi-region database replication, and zero-downtime CI/CD pipelines.",
-      gradient: "from-[#3B82F6] via-[#06B6D4] to-[#00263A]",
+      gradient: "from-[#3B82F6] via-[#06B6D4] to-[#3A3A3A]",
       color: "#3B82F6",
       tech: ["AWS EKS", "Terraform", "Docker", "PostgreSQL HA", "Kubernetes"],
       codeSnippet: `# Terraform Multi-Region Cluster Provisioning
@@ -98,7 +98,7 @@ resource "aws_eks_cluster" "softvyank_cluster" {
       badge: "Automated ML & AI Pipelines",
       title: "FastAPI Vector Search & LLM Relays",
       description: "Custom machine learning route optimization engines and retrieval-augmented generation pipelines tailored to operational data.",
-      gradient: "from-[#F59E0B] via-[#EF4444] to-[#00263A]",
+      gradient: "from-[#F59E0B] via-[#EF4444] to-[#3A3A3A]",
       color: "#F59E0B",
       tech: ["Python 3.12", "FastAPI", "Pinecone", "PyTorch", "Docker"],
       codeSnippet: `# FastAPI Vector Embedding Stream Relay
@@ -124,18 +124,18 @@ async def calculate_route_optimization(payload: RouteRequest):
         <span
           className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full shadow-sm"
           style={{
-            color: "#00263A",
-            background: "rgba(9, 223, 243, 0.12)",
-            border: "1px solid rgba(9, 223, 243, 0.28)",
+            color: "#3A3A3A",
+            background: "rgba(255, 118, 37, 0.12)",
+            border: "1px solid rgba(255, 118, 37, 0.28)",
           }}
         >
-          <Activity className="w-3.5 h-3.5 text-[#09DFF3] animate-pulse" />
+          <Activity className="w-3.5 h-3.5 text-[#FF7625] animate-pulse" />
           Interactive Architecture Studio
         </span>
-        <h2 className="text-3xl md:text-5xl font-extrabold font-poppins text-[#00263A] leading-tight">
+        <h2 className="text-3xl md:text-5xl font-extrabold font-poppins text-[#3A3A3A] leading-tight">
           Test our live engineering performance parameters
         </h2>
-        <p className="text-sm md:text-base font-inter text-[#466D81]">
+        <p className="text-sm md:text-base font-inter text-[#6B6B6B]">
           Click across tech stacks to inspect real-time metrics, code architecture, and high-scale benchmarks.
         </p>
       </div>
@@ -156,12 +156,12 @@ async def calculate_route_optimization(payload: RouteRequest):
               onClick={() => setActiveTab(tabKey)}
               className={`px-5 py-2.5 rounded-xl text-xs md:text-sm font-bold font-poppins transition-all duration-300 flex items-center gap-2 ${
                 isSelected
-                  ? "bg-[#00263A] text-white shadow-md scale-[1.02]"
-                  : "text-[#466D81] hover:text-[#00263A] hover:bg-slate-100/80"
+                  ? "bg-[#3A3A3A] text-white shadow-md scale-[1.02]"
+                  : "text-[#6B6B6B] hover:text-[#3A3A3A] hover:bg-slate-100/80"
               }`}
             >
               {isSelected && (
-                <span className="w-2 h-2 rounded-full bg-[#09DFF3] animate-ping" />
+                <span className="w-2 h-2 rounded-full bg-[#FF7625] animate-ping" />
               )}
               {labels[tabKey]}
             </button>
@@ -173,7 +173,7 @@ async def calculate_route_optimization(payload: RouteRequest):
       <div
         className="rounded-3xl p-8 md:p-12 shadow-2xl relative overflow-hidden text-white transition-all duration-500 border border-cyan-500/20"
         style={{
-          background: "linear-gradient(135deg, #00263A 0%, #001824 60%, #003554 100%)",
+          background: "linear-gradient(135deg, #3A3A3A 0%, #1A1A1A 60%, #003554 100%)",
         }}
       >
         {/* Dynamic Glow Blob matching active tab */}
@@ -207,7 +207,7 @@ async def calculate_route_optimization(payload: RouteRequest):
             disabled={isSimulating}
             className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold font-mono transition-all duration-300 bg-white/10 hover:bg-white/20 border border-white/20 hover:border-cyan-400 shadow-md active:scale-95"
           >
-            <RefreshCw className={`w-3.5 h-3.5 text-[#09DFF3] ${isSimulating ? "animate-spin" : ""}`} />
+            <RefreshCw className={`w-3.5 h-3.5 text-[#FF7625] ${isSimulating ? "animate-spin" : ""}`} />
             {isSimulating ? "Simulating Traffic..." : "Run Stress Benchmark"}
           </button>
         </div>
@@ -274,7 +274,7 @@ async def calculate_route_optimization(payload: RouteRequest):
               {/* Real-time Telemetry Bar */}
               <div className="mt-5 pt-3 border-t border-slate-800 flex items-center justify-between text-[11px] text-slate-400">
                 <span className="flex items-center gap-1.5">
-                  <Server className="w-3.5 h-3.5 text-[#09DFF3]" />
+                  <Server className="w-3.5 h-3.5 text-[#FF7625]" />
                   Active Latency: <strong className="text-cyan-300">{simMetrics.latency}ms</strong>
                 </span>
                 <span className="text-emerald-400 font-bold">

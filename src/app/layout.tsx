@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
+import FooterWrapper from "@/components/FooterWrapper";
 import CustomCursor from "@/components/CustomCursor";
 
 export const metadata: Metadata = {
@@ -19,14 +19,14 @@ export default function RootLayout({
     <html lang="en" className="h-full scroll-smooth" data-scroll-behavior="smooth">
       <body
         className="min-h-full flex flex-col antialiased"
-        style={{ background: "#f0f7fa", color: "#00263A" }}
+        style={{ background: "#FFFFFF", color: "#3A3A3A" }}
       >
         <CustomCursor />
         <Navbar />
         <main className="flex-grow">
           {children}
         </main>
-        <Footer />
+        <FooterWrapper />
       </body>
     </html>
   );
